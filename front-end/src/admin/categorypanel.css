@@ -1,0 +1,134 @@
+/* categoryPanel744.css */
+
+.adminPanel744 {
+    padding: 20px;
+    max-width: 600px;
+    margin-top: 40px;
+    margin-left: 25%;
+    margin-bottom: 40px;
+    border: 2px solid #ccc; /* Form border */
+    border-radius: 8px;
+    background-color: #f9f9f9;
+  }
+  
+  .header744 {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .section744 {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 1px solid #e0e0e0; /* Border for each section */
+    border-radius: 5px;
+    background-color: #fff;
+  }
+  
+  .section744 h3 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 15px;
+  }
+  
+  .inputGroup744 {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 15px;
+  }
+  
+  .inputGroup744 label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 5px;
+  }
+  
+  .fileInput744{
+    width: 80%;
+    padding: 10px;
+    font-size: 16px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f4f4f4;
+    outline: none;
+
+  } 
+  
+ /* categoryPanel744.css */
+
+    .textField744 {
+    width: 90%;
+    padding: 8px;
+    font-size: 16px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical; /* Allows vertical resizing */
+    min-height: 100px; /* Set a minimum height if desired */
+  }
+  
+  
+  .fileInput744:hover, .textField744:hover {
+    background-color: #e9e9e9;
+  }
+  
+  .addImageButton744 {
+    padding: 10px 15px;
+    font-size: 14px;
+    color: #fff;
+    background-color: #28a745;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  
+  .addImageButton744:hover {
+    background-color: #218838;
+  }
+  
+  .submitButton744 {
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
+  }
+  
+  .submitButton744:hover {
+    background-color: #0056b3;
+  }
+  
+  .statusMessage744 {
+    margin-top: 20px;
+    font-size: 14px;
+    color: green;
+    text-align: center;
+  }
+
+  /* categoryPanel744.css */
+
+/* Styling for the text input fields */
+.textInput744 {
+    width: 50%; /* Makes the input field take up the full width of its container */
+    padding: 8px; /* Adds padding inside the input field */
+    margin-bottom: 10px; /* Adds space below each input field */
+    border: 1px solid #ccc; /* Adds a light gray border */
+    border-radius: 4px; /* Rounds the corners of the input field */
+    font-size: 16px; /* Increases the font size for better readability */
+    transition: border-color 0.3s ease; /* Smooth transition for border color change */
+    text-align: center;
+  }
+ 

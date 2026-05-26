@@ -1,0 +1,513 @@
+.application-admin-container {
+  background-color: rgb(238, 238, 238);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 1s ease-in-out;
+  height: 550px;
+}
+
+.application-admin-container h1 {
+  color: #2c3e50;
+  font-size: 2.4rem;
+  text-align: center;
+  margin-bottom: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-top: 10px;
+}
+
+.form-container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  animation: slideIn 0.8s ease-out;
+}
+
+.form-container h3 {
+  color: #34495e;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  font-size: 1rem;
+  color: #2c3e50;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #bdc3c7;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #34495e;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: #f39c12;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .application-admin-container {
+    padding: 20px;
+    height: auto; /* Adjust height for smaller screens */
+  }
+
+  .application-admin-container h1 {
+    font-size: 2rem; /* Smaller font size for h1 */
+    margin-top: 20px;
+  }
+
+  .form-container {
+    padding: 20px; /* Adjust padding for smaller screens */
+  }
+
+  .form-container h3 {
+    font-size: 1.4rem; /* Smaller font size for h3 */
+  }
+
+  .input-group input {
+    padding: 10px; /* Adjust padding for smaller inputs */
+    font-size: 0.9rem; /* Smaller font size */
+  }
+}
+
+@media (max-width: 480px) {
+  .application-admin-container {
+    padding: 15px; /* Further adjust padding for small devices */
+  }
+
+  .application-admin-container h1 {
+    font-size: 1.8rem; /* Further reduce font size for h1 */
+  }
+
+  .form-container {
+    padding: 15px; /* Adjust padding for very small screens */
+  }
+
+  .form-container h3 {
+    font-size: 1.2rem; /* Further reduce font size for h3 */
+  }
+
+  .input-group input {
+    padding: 8px; /* Adjust padding for very small inputs */
+    font-size: 0.8rem; /* Further reduce font size */
+  }
+}
+button {
+  padding: 12px 24px;
+  background: #f39c12;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button:hover {
+  background: #e67e22;
+}
+
+/* General Table Styling */
+.tableX {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 16px;
+  text-align: left;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Header */
+.tableX thead th {
+  background-color: #f39c12; /* Primary color */
+  color: white;
+  padding: 12px 15px;
+  text-align: center;
+}
+
+/* Table Rows */
+.tableX tbody tr {
+  border-bottom: 1px solid #ddd;
+}
+
+.tableX tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.tableX tbody tr:hover {
+  background-color: #eaeaea;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  button {
+    padding: 10px 20px; /* Smaller padding for mobile devices */
+    font-size: 0.9rem; /* Adjust font size */
+  }
+
+  .tableX {
+    font-size: 14px; /* Smaller font size for the table */
+    margin: 10px 0; /* Adjust margin for mobile view */
+  }
+
+  .tableX thead th {
+    padding: 10px 12px; /* Adjust padding for table header */
+  }
+
+  .tableX tbody tr {
+    font-size: 14px; /* Smaller font size for table rows */
+  }
+
+  .tableX tbody tr:nth-child(even) {
+    background-color: #f9f9f9; /* Change background for even rows on mobile */
+  }
+
+  .tableX tbody tr:hover {
+    background-color: #f0f0f0; /* Change hover effect for better visibility */
+  }
+}
+
+@media (max-width: 480px) {
+  button {
+    padding: 8px 16px; /* Even smaller padding for very small screens */
+    font-size: 0.8rem; /* Further decrease font size */
+  }
+
+  .tableX {
+    font-size: 12px; /* Decrease font size further for small screens */
+    margin: 5px 0; /* Adjust margin further */
+  }
+
+  .tableX thead th {
+    padding: 8px 10px; /* Adjust header padding */
+  }
+
+  .tableX tbody tr {
+    font-size: 12px; /* Decrease font size for table rows */
+  }
+
+  .tableX tbody tr:nth-child(even) {
+    background-color: #fafafa; /* Slightly lighter background for even rows */
+  }
+
+  .tableX tbody tr:hover {
+    background-color: #f7f7f7; /* Change hover effect for better visibility */
+  }
+}
+/* Table Data Cells */
+.tableX td, 
+.tableX th {
+  padding: 12px 15px;
+}
+
+/* Dropdown Styling */
+.tableX select {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Button Styling */
+.tableX button {
+  padding: 6px 10px;
+  margin: 0 5px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tableX button svg {
+  margin-right: 5px;
+}
+
+/* Button Styling with Centered Items */
+.tableX button {
+  padding: 6px 10px;
+  margin: 0 5px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center; /* Vertically centers items */
+  justify-content: center; /* Horizontally centers items */
+  gap: 5px; /* Adds spacing between text and icon */
+}
+
+/* Specific Button Colors */
+.tableX button:nth-child(1) {
+  background-color: #2196F3; /* Save button color */
+  color: white;
+}
+
+.tableX button:nth-child(2) {
+  background-color: #f44336; /* Delete button color */
+  color: white;
+}
+
+.tableX button:nth-child(3) {
+  background-color: #FF9800; /* Download button color */
+  color: white;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  /* Table Data Cells */
+  .tableX td, 
+  .tableX th {
+    padding: 10px 12px; /* Adjust padding for smaller screens */
+  }
+
+  /* Dropdown Styling */
+  .tableX select {
+    padding: 4px 8px; /* Adjust padding for mobile view */
+    font-size: 12px; /* Smaller font size for dropdown */
+  }
+
+  /* Button Styling */
+  .tableX button {
+    padding: 6px 8px; /* Adjust padding for buttons on mobile */
+    font-size: 12px; /* Smaller font size for buttons */
+  }
+
+  /* Specific Button Colors for mobile view */
+  .tableX button:nth-child(1),
+  .tableX button:nth-child(2),
+  .tableX button:nth-child(3) {
+    padding: 5px 8px; /* Further decrease button padding */
+    font-size: 12px; /* Adjust font size for better fit */
+  }
+}
+
+@media (max-width: 480px) {
+  /* Table Data Cells */
+  .tableX td, 
+  .tableX th {
+    padding: 8px 10px; /* Further adjust padding for mobile devices */
+  }
+
+  /* Dropdown Styling */
+  .tableX select {
+    padding: 3px 6px; /* Further adjust padding for small screens */
+    font-size: 10px; /* Decrease font size for dropdown */
+  }
+
+  /* Button Styling */
+  .tableX button {
+    padding: 5px 7px; /* Smaller padding for buttons */
+    font-size: 10px; /* Smaller font size for buttons */
+  }
+
+  /* Specific Button Colors for mobile view */
+  .tableX button:nth-child(1),
+  .tableX button:nth-child(2),
+  .tableX button:nth-child(3) {
+    padding: 4px 6px; /* Further decrease button padding */
+    font-size: 10px; /* Adjust font size for better fit */
+  }
+}
+
+/* Responsive Table */
+.applications-list {
+  overflow-x: auto;
+}
+
+.tableX {
+  min-width: 800px; /* Ensures table does not shrink below a certain width */
+}
+
+/* Dropdown Styling */
+select {
+  padding: 10px;
+  border: 2px solid #bdc3c7;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #34495e;
+  background: #ecf0f1;
+  transition: border-color 0.3s ease;
+}
+
+select:hover {
+  border-color: #f39c12;
+}
+
+/* Edit Modal Styling */
+.edit-modal {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 400px;
+  z-index: 100;
+}
+
+.edit-modal h3 {
+  color: #f39c12;
+  font-size: 1.7rem;
+  margin-bottom: 20px;
+}
+
+.edit-modal .input-group label {
+  font-size: 1rem;
+  color: #2c3e50;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.edit-modal .input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #bdc3c7;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #34495e;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  /* Adjust table width for smaller screens */
+  .tableX {
+    min-width: 600px; /* Adjust table width for tablet screens */
+  }
+
+  /* Adjust select dropdown padding and font size */
+  select {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+
+  /* Adjust modal width for smaller screens */
+  .edit-modal {
+    width: 90%; /* Make the modal width responsive */
+    padding: 20px; /* Reduce padding for smaller screens */
+  }
+
+  .edit-modal h3 {
+    font-size: 1.5rem; /* Reduce font size for modal header */
+  }
+
+  .edit-modal .input-group label {
+    font-size: 0.9rem; /* Reduce font size for labels */
+  }
+
+  .edit-modal .input-group input {
+    padding: 10px; /* Reduce padding for input fields */
+    font-size: 0.9rem; /* Reduce font size for input fields */
+  }
+}
+
+@media (max-width: 480px) {
+  /* Adjust table width for very small screens */
+  .tableX {
+    min-width: 400px; /* Further adjust table width for smaller screens */
+  }
+
+  /* Adjust select dropdown padding and font size for smaller screens */
+  select {
+    padding: 6px;
+    font-size: 0.8rem;
+  }
+
+  /* Adjust modal width for very small screens */
+  .edit-modal {
+    width: 90%; /* Keep modal width responsive */
+    padding: 15px; /* Further reduce padding */
+  }
+
+  .edit-modal h3 {
+    font-size: 1.3rem; /* Further reduce font size for modal header */
+  }
+
+  .edit-modal .input-group label {
+    font-size: 0.8rem; /* Further reduce font size for labels */
+  }
+
+  .edit-modal .input-group input {
+    padding: 8px; /* Further reduce padding for input fields */
+    font-size: 0.8rem; /* Further reduce font size for input fields */
+  }
+}
+/* Edit Modal Button Styling */
+.edit-modal button {
+  background: #f39c12;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 15px;
+  transition: background 0.3s ease;
+}
+
+.edit-modal button:hover {
+  background: #e67e22;
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes fadeInTableX {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes slideIn {
+  0% { transform: translateY(-30px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  /* Edit Modal Button */
+  .edit-modal button {
+    padding: 10px 20px; /* Adjust padding for smaller screens */
+    font-size: 0.9rem; /* Adjust font size for better fit */
+    margin-top: 12px; /* Adjust margin */
+  }
+
+  /* Adjust the modal animation */
+  .edit-modal {
+    animation: fadeIn 0.6s ease-in-out; /* Adjust speed for mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  /* Edit Modal Button */
+  .edit-modal button {
+    padding: 8px 16px; /* Further adjust padding for very small screens */
+    font-size: 0.8rem; /* Further reduce font size for smaller devices */
+    margin-top: 10px; /* Further reduce margin */
+  }
+
+  /* Adjust the modal animation */
+  .edit-modal {
+    animation: fadeIn 0.5s ease-in-out; /* Adjust speed for very small screens */
+  }
+}

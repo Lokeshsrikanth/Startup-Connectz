@@ -1,0 +1,190 @@
+.footer123 {
+    padding: 20px;
+    font-family:'Georgia';
+    background-color: #002366;
+  }
+  
+  .footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin-left: 0 auto;
+    padding-left: 10px;
+  }
+  
+  .footer-left {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+  }
+  .footer-logo img {
+    width: 60px; /* Adjust as necessary */
+    margin-bottom: 10px;
+    margin-left: 40px;
+    mix-blend-mode: difference;
+  }
+  .footer-info h2 {
+    margin: 0;
+    font-size: 18px;
+    color: white;
+  }
+  .footer-info p{
+    margin: 5px 0;
+    font-size: 14px;
+    color:white;
+  }
+  .footer-middle1 {
+    display: flex;
+    flex-direction: column;
+    margin-right: 200px;
+    margin-top: 10px;
+  }
+  .footer-middle1 ul {
+    list-style: none;
+    padding: 0;
+  }
+  .footer-middle1 ul li {
+    margin-bottom: 10px;
+  }
+  .footer-middle1 ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  .footer-middle2{
+    display: flex;
+    flex-direction: column;
+  }
+  .footer-middle2 p{
+    color: white;
+    margin-bottom: 10px;
+  }
+  .footer-middle2 ul {
+    list-style: none;
+    padding: 0;
+  }
+  .footer-middle2 ul li {
+    margin-bottom: 10px;
+  }
+  .footer-middle2 ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  .footer-right {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+  }
+  .footer-right p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: white;
+  }
+  .social-links img{
+    height: 30px;
+    width: 30px;
+    margin-right: 10px;
+  }
+  #twitter{
+    border-radius: 50%;
+  }
+  .footer-copyright{
+    text-align: center;
+    color: white;
+    margin-top: 10px;
+  }
+  .footer-lef, .footer-log, .footer-inf, .social-link, .foot-down, .footer-mid, .footer-mid2, .copyright, #mbl{
+    display: none;
+  }
+/* Mobile view (for screens up to 480px wide) */
+@media (max-width: 480px) {
+  .footer-container-desktop{
+    display: none;
+ 
+  }
+  footer{
+    width: 520px;
+  }
+  .footer-lef, .footer-log, .footer-inf, .social-link, .foot-down, .footer-mid, .footer-mid2, .copyright, #mbl{
+    display: block;
+  }
+  .copyright{
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+  }
+  .footer-log img{
+    height: 50px;
+    width: 80px;
+    margin-right: 340px;
+    mix-blend-mode: difference;
+  }
+  .footer-inf h2{
+    color: white;
+    margin-left: 20px;
+    text-align: center;
+    margin-top: -40px;
+  }
+  .footer-inf p{
+    text-align: center;
+    color: rgb(218, 218, 218);
+  }
+  .foot-down{
+    margin-top: 20px;
+  }
+  .footer-mid{
+    flex-direction: column;
+    margin-right: 200px;
+    margin-top: 10px;
+    width: 100px;
+  }
+  .footer-mid ul {
+    list-style: none;
+  }
+  .footer-mid ul li {
+    margin-bottom: 10px;
+  }
+  .footer-mid ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  .footer-mid2{
+    display: flex;
+    flex-direction: column;
+    margin-left: -100px ;
+    width: 200px;
+    margin-top: 10px;
+  }
+  .footer-mid2 p{
+    color: white;
+    font-size: 15px;
+  }
+  .footer-mid2 ul {
+    list-style: none;
+    padding: 0;
+  }
+  .footer-mid2 ul li {
+    margin-bottom: 10px;
+    margin-left: -75px;
+  }
+  .footer-mid2 ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  .foot-down{
+    display: inline-flex;
+  }
+  .social-link{
+     margin-top: 20px;
+  }
+  .social-link img{
+    height: 30px;
+    width: 30px;
+    margin-right: 10px;
+  }
+}

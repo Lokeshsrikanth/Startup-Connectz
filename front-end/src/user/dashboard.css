@@ -1,0 +1,108 @@
+.dashboard-container379 {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+.sidebar379 {
+  width: 250px;
+  background-color: #1e3a8a;
+  color: #fff;
+  padding: 20px;
+}
+.header p{
+  text-align: center;
+  color: rgb(187, 187, 187);
+}
+.sidebar379 p{
+  text-align: center;
+}
+
+.sidebar379 h2 {
+  font-size: 30px;
+  color: white;
+  margin-top: 25px;
+  
+}
+
+
+.main-content379 {
+  flex: 1;
+  padding: 20px;
+  background-color: #f9fafb;
+}
+.header379 p {
+  color: #6b7280;
+}
+
+.content379 {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.content-box379 {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  flex: 1 1 300px;
+}
+
+.content-box379 h2 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.content-box379 p {
+  color: #4b5563;
+}
+.content-box379:hover{
+  background-color: rgb(223, 221, 255);
+  transition-duration: 0.5s;
+}
+.profileimg379 {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+.profile-category379{
+  font-size: 15px;
+  color:white;
+}
+.logoutbtn379{
+  background-color: rgb(231, 39, 39);
+  border-radius: 10px;
+  height: 40px;
+  width: 200px;
+  text-align: center;
+  text-decoration: none;
+  color:white;
+  font-size: medium;
+}
+.logoutbtn379:hover{
+  background-color: rgb(198, 0, 0);
+}
+.edit-logo-btn379 {
+  margin: 10px 0;
+  padding: 5px 10px;
+  font-size: 14px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.edit-logo-btn379:hover {
+  background-color: #0056b3;
+}
+.profile-name379{
+  color: white;
+  font-size: 20px;
+}
+.profile-email379{
+  margin-top: -10px;
+  color: white;
+}

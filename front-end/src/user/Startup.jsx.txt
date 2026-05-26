@@ -1,0 +1,272 @@
+import React, { useState } from "react";
+import "./Startup.css";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faStar, faStarHalfAlt } from "@fortawesome/free-solid-svg-icons";
+import { faStar as faStarEmpty } from "@fortawesome/free-regular-svg-icons";
+
+// Dropdown options for filters
+const industries = ["Technology", "Healthcare", "Education"];
+const sectors = ["Public", "Private", "Non-profit"];
+const stateCityMap = {
+  AndhraPradesh: ["Visakhapatnam", "Vijayawada", "Tirupati", "Guntur"],
+  ArunachalPradesh: ["Itanagar", "Tawang", "Naharlagun", "Ziro"],
+  Assam: ["Guwahati", "Jorhat", "Dibrugarh", "Silchar"],
+  Bihar: ["Patna", "Gaya", "Muzaffarpur", "Bhagalpur"],
+  Chhattisgarh: ["Raipur", "Bilaspur", "Durg", "Korba"],
+  Goa: ["Panaji", "Vasco da Gama", "Margao", "Mapusa"],
+  Gujarat: ["Ahmedabad", "Surat", "Vadodara", "Rajkot"],
+  Haryana: ["Chandigarh", "Faridabad", "Gurugram", "Panipat"],
+  HimachalPradesh: ["Shimla", "Manali", "Kullu", "Solan"],
+  Jharkhand: ["Ranchi", "Jamshedpur", "Dhanbad", "Hazaribagh"],
+  Karnataka: ["Bengaluru", "Mysuru", "Mangaluru", "Hubballi"],
+  Kerala: ["Thiruvananthapuram", "Kochi", "Kozhikode", "Thrissur"],
+  MadhyaPradesh: ["Bhopal", "Indore", "Gwalior", "Jabalpur"],
+  Maharashtra: ["Mumbai", "Pune", "Nagpur", "Nashik"],
+  Manipur: ["Imphal", "Thoubal", "Kangpokpi", "Churachandpur"],
+  Meghalaya: ["Shillong", "Tura", "Jowai", "Nongstoin"],
+  Mizoram: ["Aizawl", "Kolasib", "Lunglei", "Champhai"],
+  Nagaland: ["Kohima", "Dimapur", "Mokokchung", "Tuensang"],
+  Odisha: ["Bhubaneswar", "Cuttack", "Rourkela", "Berhampur"],
+  Punjab: ["Chandigarh", "Amritsar", "Ludhiana", "Jalandhar"],
+  Rajasthan: ["Jaipur", "Udaipur", "Jodhpur", "Kota"],
+  Sikkim: ["Gangtok", "Namchi", "Jorethang", "Mangan"],
+  TamilNadu: ["Chennai", "Coimbatore", "Madurai", "Tiruchirappalli"],
+  Telangana: ["Hyderabad", "Warangal", "Khammam", "Karimnagar"],
+  Tripura: ["Agartala", "Udaipur", "Amarpur", "Sabroom"],
+  UttarPradesh: ["Lucknow", "Kanpur", "Varanasi", "Agra"],
+  Uttarakhand: ["Dehradun", "Nainital", "Haridwar", "Rishikesh"],
+  WestBengal: ["Kolkata", "Siliguri", "Asansol", "Durgapur"],
+  Delhi: ["New Delhi", "Dwarka", "Karol Bagh", "Saket"],
+  JammuAndKashmir: ["Srinagar", "Jammu", "Sopore", "Anantnag"],
+  Ladakh: ["Leh", "Kargil", "Zanskar"],
+  Lakshadweep: ["Kavaratti", "Minicoy", "Agatti"],
+  AndamanAndNicobar: ["Port Blair", "Car Nicobar", "Diglipur"],
+  Puducherry: ["Puducherry", "Auroville", "Yanam", "Karaikal"],
+};
+
+
+// Startup data
+const startups = [
+  {
+    id: 1,
+    logo: "/images/logo startup.jpg",
+    name: "Nano Nexus India",
+    stage: "Ideation",
+    rating: 4.5,
+    location: "TamilNadu",
+    category: "Technology",
+    sector: "Private",
+    city: "Chennai",
+    dpiitVerified: true,
+  },
+  {
+    id: 2,
+    logo: "/images/logo startup.jpg",
+    name: "Qumir Healthcare",
+    stage: "Early Traction",
+    rating: 3,
+    location: "Karnataka",
+    category: "Healthcare",
+    sector: "Public",
+    city: "Bengaluru",
+    dpiitVerified: false,
+  },
+  {
+    id: 3,
+    logo: "/images/logo startup.jpg",
+    name: "EduBridge",
+    stage: "Growth",
+    rating: 4,
+    location: "Maharashtra",
+    category: "Education",
+    sector: "Non-profit",
+    city: "Pune",
+    dpiitVerified: true,
+  },
+  {
+    id: 4,
+    logo: "/images/logo startup.jpg",
+    name: "HealthifyPlus",
+    stage: "Expansion",
+    rating: 5,
+    location: "Gujarat",
+    category: "Healthcare",
+    sector: "Private",
+    city: "Ahmedabad",
+    dpiitVerified: false,
+  },
+  {
+    id: 5,
+    logo: "/images/logo startup.jpg",
+    name: "TechHorizon",
+    stage: "Scaling",
+    rating: 4.8,
+    location: "Delhi",
+    category: "Technology",
+    sector: "Private",
+    city: "New Delhi",
+    dpiitVerified: true,
+  },
+];
+
+// Component to display rating stars
+const renderRatingStars = (rating) => {
+  const fullStars = Math.floor(rating);
+  const halfStar = rating % 1 !== 0 ? (
+    <FontAwesomeIcon icon={faStarHalfAlt} className="half-star" />
+  ) : null;
+  const emptyStars = 5 - Math.ceil(rating);
+
+  return (
+    <div className="rating">
+      {Array(fullStars)
+        .fill()
+        .map((_, i) => (
+          <FontAwesomeIcon key={`full-${i}`} icon={faStar} className="full-star" />
+        ))}
+      {halfStar}
+      {Array(emptyStars)
+        .fill()
+        .map((_, i) => (
+          <FontAwesomeIcon key={`empty-${i}`} icon={faStarEmpty} className="empty-star" />
+        ))}
+    </div>
+  );
+};
+
+// Component for each startup card
+const StartupCard = ({ logo, name, stage, rating, location, category, sector, city }) => (
+  <div className="startup-card">
+    <img src={logo} alt={`${name} logo`} className="startup-logo" />
+    <div className="startup-info">
+      <h3>{name}</h3>
+      <p>{stage}</p>
+      <div className="startup-details">
+        <p><strong>State:</strong> {location}</p>
+        <p><strong>City:</strong> {city}</p>
+        <p><strong>Sector:</strong> {sector}</p>
+        <p><strong>Industry:</strong> {category}</p>
+        <div className="rating">{renderRatingStars(rating)}</div>
+      </div>
+    </div>
+  </div>
+);
+
+// Main Startup component
+const Startup = () => {
+  const [filters, setFilters] = useState({
+    sortBy: "",
+    rating: 0,
+    dpiitVerified: false,
+    industry: "",
+    sector: "",
+    state: "",
+    city: "",
+  });
+
+  const handleFilterChange = (filterKey, value) => {
+    setFilters((prevFilters) => ({
+      ...prevFilters,
+      [filterKey]: value,
+      ...(filterKey === "state" && { city: "" }), // Reset city when state changes
+    }));
+  };
+
+  const availableCities = filters.state ? stateCityMap[filters.state] : [];
+
+  const filteredStartups = startups.filter(
+    (startup) =>
+      (filters.rating === 0 || startup.rating >= filters.rating) &&
+      (filters.dpiitVerified === false || startup.dpiitVerified === filters.dpiitVerified) &&
+      (filters.industry === "" || startup.category === filters.industry) &&
+      (filters.state === "" || startup.location === filters.state) &&
+      (filters.sector === "" || startup.sector === filters.sector) &&
+      (filters.city === "" || startup.city === filters.city)
+  );
+
+  const sortedStartups = [...filteredStartups].sort((a, b) => {
+    if (filters.sortBy === "rating") {
+      return b.rating - a.rating;
+    } else if (filters.sortBy === "name") {
+      return a.name.localeCompare(b.name);
+    }
+    return 0;
+  });
+
+  return (
+    <div className="startup-container">
+      <div className="filters-container">
+        <select onChange={(e) => handleFilterChange("sortBy", e.target.value)}>
+          <option value="">Sort By</option>
+          <option value="rating">Rating</option>
+          <option value="name">Name</option>
+        </select>
+        <select onChange={(e) => handleFilterChange("rating", parseFloat(e.target.value))}>
+          <option value="0">All Ratings</option>
+          <option value="3.5">3.5+</option>
+          <option value="4.0">4.0+</option>
+          <option value="4.5">4.5+</option>
+          <option value="5.0">5.0+</option>
+        </select>
+        <label>
+          DPIIT Verified
+          <input
+            type="checkbox"
+            onChange={(e) => handleFilterChange("dpiitVerified", e.target.checked)}
+          />
+        </label>
+        <select onChange={(e) => handleFilterChange("industry", e.target.value)}>
+          <option value="">Industry</option>
+          {industries.map((industry) => (
+            <option key={industry} value={industry}>
+              {industry}
+            </option>
+          ))}
+        </select>
+        <select onChange={(e) => handleFilterChange("sector", e.target.value)}>
+          <option value="">Sector</option>
+          {sectors.map((sector) => (
+            <option key={sector} value={sector}>
+              {sector}
+            </option>
+          ))}
+        </select>
+        <select onChange={(e) => handleFilterChange("state", e.target.value)}>
+          <option value="">State</option>
+          {Object.keys(stateCityMap).map((state) => (
+            <option key={state} value={state}>
+              {state}
+            </option>
+          ))}
+        </select>
+        <select
+          onChange={(e) => handleFilterChange("city", e.target.value)}
+          disabled={!filters.state}
+        >
+          <option value="">City</option>
+          {availableCities.map((city) => (
+            <option key={city} value={city}>
+              {city}
+            </option>
+          ))}
+        </select>
+      </div>
+
+      <div className="content-split">
+        <div className="profiles-section">
+          {sortedStartups.map((startup) => (
+            <StartupCard key={startup.id} {...startup} />
+          ))}
+          {sortedStartups.length === 0 && <p>No startups match the selected filters.</p>}
+        </div>
+        <div className="ads-section">
+          <h3>Sponsored Ads</h3>
+          <div className="ad-box">Ad Content 1</div>
+          <div className="ad-box">Ad Content 2</div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Startup;

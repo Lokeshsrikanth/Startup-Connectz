@@ -1,0 +1,99 @@
+.dashboard-wrapper {
+    padding: 40px;
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9; /* Light background for the entire dashboard */
+}
+
+/* Statistics Container */
+.statistics-container {
+    margin-bottom: 30px;
+   /* Space between statistics and recent users section */
+}
+
+/* Grid Layout for Statistics */
+.statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Responsive columns */
+    gap: 70px;
+    margin-bottom: 30px; /* Space between rows */
+  
+}
+/* Individual Statistic Card */
+.statistic-card:hover{
+    background-color: #8134ed;
+    transform: scale(1.05);
+    transition-duration: 0.25s;
+}
+
+/* Recent Users Section */
+.recent-users-wrapper {
+    background-color: #fff; /* White background for the recent users section */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.recent-users-wrapper h3 {
+    font-size: 24px; /* Larger font for section header */
+    margin-bottom: 15px; /* Space below the header */
+    color: #333; /* Dark text color */
+}
+
+/* Recent Users List */
+.recent-users-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Space between user items */
+}
+
+/* Individual User Item */
+.user-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Center items vertically */
+    background-color: #e0e0e0; /* Light gray background */
+    padding: 15px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.user-item:hover {
+    background-color: #d4d4d4; /* Darker gray on hover */
+}
+
+.user-item span {
+    flex: 1; /* Allow spans to take up space evenly */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .statistics-grid {
+        grid-template-columns: 1fr; /* Stack columns on smaller screens */
+    }
+}
+
+.statistic-card {
+    background: linear-gradient(135deg, #00d4a3, #00b0ff); /* Gradient from green to blue */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column; /* Stack title and value vertically */
+    align-items: center;
+    font-weight: bold;
+}
+
+
+.stat-title {
+    font-size: 1.2em; /* Slightly larger font for title */
+    font-weight: bold;
+    margin-bottom: 5px; /* Space between title and value */
+}
+
+.stat-value {
+    font-size: 1em; /* Smaller font for value */
+    opacity: 0.8; /* Slightly lighter to differentiate */
+}

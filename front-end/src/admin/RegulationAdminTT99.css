@@ -1,0 +1,154 @@
+/* Overall container for the admin panel */
+.admin-panelTT99 { 
+  max-width: 900px; /* Center the container with a max width */
+  margin: auto; /* Center align the container */
+  padding: 30px;
+  background-color: #f9f9f9; /* Light background for readability */
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+ 
+}
+
+  
+  /* Title of the admin panel */
+  .admin-titleTT99 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  /* Form container */
+  .formTT99 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+  
+  /* Input fields and text area */
+  .inputTT99,
+  .textareaTT99,
+  .file-inputTT99 {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* Button styling */
+  .buttonTT99 {
+    padding: 12px;
+    background-color: #1f4cc7;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 200px;
+    margin: auto;
+  }
+  
+  .buttonTT99:hover {
+    background-color: #244ec0;
+  }
+  
+  /* Error message */
+  .error-messageTT99 {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  
+  /* Table styling */
+  .tableTT99 {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+  }
+  
+  .table-rowTT99 {
+    border: 1px solid #ddd;
+  }
+  
+  /* Table header */
+  .table-headerTT99 {
+    background-color: #1f4cc7;
+    color: white;
+    text-align: left;
+    padding: 12px;
+    font-size: 16px;
+  }
+  
+  /* Table cells */
+  .table-cellTT99 {
+    padding: 12px;
+    font-size: 16px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  /* Action buttons inside table */
+  .actionsTT99 button {
+    margin-right: 10px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  /* Edit button */
+  .edit-btnTT99 {
+    background-color: #2196f3;
+    color: white;
+    border: none;
+  }
+  
+  .edit-btnTT99:hover {
+    background-color: #1e88e5;
+  }
+  
+  /* Delete button */
+  .delete-btnTT99 {
+    background-color: #f44336;
+    color: white;
+    border: none;
+  }
+  
+  .delete-btnTT99:hover {
+    background-color: #e53935;
+  }
+  
+  /* No data message */
+  .no-dataTT99 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 18px;
+    color: #777;
+  }
+  
+  /* File input styling */
+  .file-inputTT99 {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #fff;
+    margin-bottom: 15px;
+  }
+/* File input preview styling */
+.file-previewTT99 {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+    font-weight: bold;
+  }
+    

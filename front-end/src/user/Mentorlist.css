@@ -1,0 +1,321 @@
+.mentorlist-container85 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.banner85 {
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(135deg, #003366, #0066cc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  color: white;
+}
+
+.filters-container85 {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  background-color: #f1f1f1;
+  flex-wrap: wrap; /* Allows filters to wrap on smaller screens */
+}
+
+.filter85 {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: white;
+  outline: none;
+  margin: 5px; /* Adds spacing between filters */
+}
+
+.filter85:hover {
+  border-color: #007BFF;
+}
+
+.filter85:focus {
+  border-color: #0056b3;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.content-container85 {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap; /* Ensures content adapts to smaller screens */
+  gap: 15px; /* Adds spacing between items */
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .banner85 {
+    height: 150px; /* Reduce height for smaller screens */
+    font-size: 2.5rem; /* Adjust font size */
+    margin-top: 5px;
+    width: 520px; 
+    height: 100px;
+    margin-right: 40px;
+  }
+
+  .filters-container85 {
+    flex-direction: column; /* Stack filters vertically */
+    align-items: center; /* Center filters */
+    padding: 10px;
+    margin-left: 70px;
+  }
+
+  .filter85 {
+    margin-right: 110px;
+    width: 70%; /* Make filters occupy most of the width */
+    text-align: center; /* Center align text */
+  }
+
+  .content-container85 {
+    flex-direction: row; /* Stack content vertically */
+    gap: 5px;
+    margin-left: 60px;
+    width: 70%; 
+  }
+}
+
+@media (min-width: 769px) {
+  .filters-container85 {
+    flex-wrap: nowrap; /* Ensure filters are inline for larger screens */
+  }
+
+  .filter85 {
+    width: auto; /* Maintain normal width */
+  }
+
+  .content-container85 {
+    flex-wrap: nowrap; /* Ensure content is inline */
+    gap: 20px;
+  }
+}
+
+ /* Profile */
+
+.profile-container85 {
+  display: flex;
+  flex-wrap: wrap; /* Allows wrapping if there are multiple profiles */
+  gap: 15px; /* Adds space between profile cards */
+  justify-content: center; /* Center profiles on smaller screens */
+  padding: 10px; /* Adds padding around the container */
+}
+
+.profile85 {
+  display: flex; /* Flex layout to place image and content side by side */
+  flex-direction: row; /* Default to horizontal layout */
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  align-items: flex-start; /* Align items at the top */
+  gap: 20px; /* Adds space between the image and the content */
+  width: 100%; /* Full width by default */
+  max-width: 880px; /* Restrict max width for larger screens */
+  margin: 15px 0;
+  background-color: white; /* Optional: Add a background color */
+}
+
+.profile-image85 {
+  width: 100px; /* Adjust for smaller screens */
+  height: 100px;
+  border-radius: 50%;
+  align-items: center;
+  border: 2px solid #ddd;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  object-fit: cover; /* Ensures the image doesn't stretch */
+}
+
+.profile-details85 {
+  display: flex;
+  flex-direction: column; /* Stacks content vertically */
+  gap: 10px; /* Adds spacing between vertical content */
+}
+
+.profile-name85 {
+  font-size: 1.25rem; /* Adjust font size for smaller screens */
+  margin: 0;
+  font-weight: bold;
+}
+
+.profile-job-title85,
+.profile-industry-experience85,
+.profile-state85,
+.profile-city85 {
+  margin: 0;
+  font-size: 0.9rem; /* Adjust font size as needed */
+}
+
+.profile-rating85 {
+  margin-top: 10px; /* Adds some space above the rating */
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .profile85 {
+    flex-direction: column; /* Stack image and content vertically */
+    align-items: center; /* Center align content */
+    text-align: center; /* Center text alignment */
+    padding: 10px; /* Reduce padding for smaller screens */
+  }
+
+  .profile-image85 {
+    width: 80px; /* Smaller image size */
+    height: 80px;
+  }
+
+  .profile-details85 {
+    gap: 8px; /* Reduce gap for compact view */
+  }
+
+  .profile-name85 {
+    font-size: 1.1rem; /* Smaller font size for names */
+  }
+
+  .profile-job-title85,
+  .profile-industry-experience85,
+  .profile-state85,
+  .profile-city85 {
+    font-size: 0.85rem; /* Adjust font size for smaller screens */
+  }
+}
+
+@media (min-width: 769px) {
+  .profile85 {
+    flex-direction: row; /* Default to horizontal layout */
+    padding: 20px; /* More spacious padding for larger screens */
+  }
+
+  .profile-image85 {
+    width: 120px;
+    height: 120px;
+  }
+
+  .profile-name85 {
+    font-size: 1.5rem; /* Larger font size for names */
+  }
+
+  .profile-job-title85,
+  .profile-industry-experience85,
+  .profile-state85,
+  .profile-city85 {
+    font-size: 1rem; /* Standard font size for larger screens */
+  }
+}
+/* Google Ads Section (Responsive) */
+
+.ads-section85 {
+  flex: 3;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 15px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.ads-section85 h3 {
+  margin: 0 0 15px 0;
+  font-size: 1.3rem;
+  color: #333;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.ad-box85 {
+  height: 200px;
+  background-color: #f4f4f4;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  color: #777;
+  border: 1px dashed #ccc;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .ads-section85 {
+    padding: 15px;
+    margin: 10px;
+  }
+
+  .ads-section85 h3 {
+    font-size: 1.1rem; /* Slightly smaller font size for headings */
+  }
+
+  .ad-box85 {
+    height: 150px; /* Reduce height for smaller screens */
+    font-size: 0.9rem; /* Smaller font size for ad content */
+    margin-bottom: 8px;
+  }
+}
+
+@media (min-width: 769px) {
+  .ads-section85 {
+    padding: 20px;
+    margin: 15px;
+  }
+
+  .ads-section85 h3 {
+    font-size: 1.5rem; /* Larger font size for headings on desktops */
+  }
+
+  .ad-box85 {
+    height: 200px; /* Standard height for larger screens */
+    font-size: 1rem;
+  }
+}
+
+/* Rating Section (Responsive) */
+
+.rating85 {
+  display: flex;
+  gap: 5px; /* Adds spacing between stars */
+}
+
+/* Star Styles */
+.star85 {
+  font-size: 1.5rem; /* Default size for larger screens */
+  color: gold;
+  transition: transform 0.2s ease-in-out; /* Smooth hover effect */
+}
+
+.full-star85 {
+  color: gold;
+}
+
+.half-star85 {
+  color: gold;
+}
+
+.empty-star85 {
+  color: #ddd; /* Light gray for empty stars */
+}
+
+/* Hover Effect for Stars */
+.star85:hover {
+  transform: scale(1.1); /* Slightly enlarges on hover */
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .star85 {
+    font-size: 1.2rem; /* Reduce size for smaller screens */
+  }
+}
+
+@media (min-width: 769px) {
+  .star85 {
+    font-size: 1.5rem; /* Standard size for larger screens */
+  }
+}
+
+  

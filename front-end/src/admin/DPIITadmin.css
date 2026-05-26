@@ -1,0 +1,154 @@
+.admin-panel-containerX77 {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.admin-titleX77 {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.admin-formX77 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.admin-inputX77,
+.admin-textareaX77,
+.admin-uploadX77 {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.admin-inputX77:focus,
+.admin-textareaX77:focus,
+.admin-uploadX77:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0px 0px 4px rgba(0, 123, 255, 0.5);
+}
+
+.admin-textareaX77 {
+  height: 80px;
+  resize: none;
+}
+
+.admin-buttonsX77 {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+}
+
+.add-buttonX77,
+.update-buttonX77 {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.add-buttonX77:hover,
+.update-buttonX77:hover {
+  background-color: #0056b3;
+}
+
+.admin-dataX77 {
+  margin-top: 20px;
+}
+
+.admin-itemX77 {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 15px;
+  margin-bottom: 10px;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.admin-itemX77 h2 {
+  font-size: 18px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.admin-itemX77 p {
+  font-size: 14px;
+  margin: 5px 0;
+  color: #555;
+}
+
+.admin-item-buttonsX77 {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.edit-buttonX77,
+.delete-buttonX77 {
+  background-color: #ffc107;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.delete-buttonX77 {
+  background-color: #dc3545;
+}
+
+.edit-buttonX77:hover {
+  background-color: #e0a800;
+}
+
+.delete-buttonX77:hover {
+  background-color: #c82333;
+}
+
+.admin-upload-containerX77 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-uploadX77 {
+  background-color: #f1f1f1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.admin-uploadX77:hover {
+  background-color: #e8e8e8;
+}
+
+.pdf-upload-labelX77 {
+  font-size: 14px;
+  color: #333;
+}
+
+.pdf-upload-successX77 {
+  color: #28a745;
+  font-size: 14px;
+  margin-top: 5px;
+}

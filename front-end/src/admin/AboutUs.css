@@ -1,0 +1,60 @@
+.aboutus-container {
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    height: 50%;
+  
+}
+
+.aboutus-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #000000;
+}
+
+.section, .feature-section, .new-section {
+    margin-bottom: 15px;
+}
+
+.aboutus-container label {
+    font-weight: bold;
+}
+
+.aboutus-container .section textarea,
+.aboutus-container .feature-section textarea,
+.aboutus-container .new-section input[type="text"],
+.aboutus-container .new-section textarea,
+.aboutus-container input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.add-section-btn, .update-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.add-section-btn {
+    background-color: #313fbe;
+    color: #fff;
+    margin-right: 10px;
+}
+
+.update-btn {
+    background-color: #313fbe;
+    color: white;
+}
+
+.update-btn:hover {
+    background-color: #0056b3;
+}

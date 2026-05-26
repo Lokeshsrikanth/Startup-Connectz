@@ -1,0 +1,27 @@
+.swiper-button-next,
+.swiper-button-prev {
+  color: #007bff;
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+}
+
+.contact-btn {
+  background: #007bff;
+  color: #fff;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+}
+
+.contact-btn:hover {
+  background: #0056b3;
+  box-shadow: 0 5px 15px rgba(0, 86, 179, 0.5);
+}

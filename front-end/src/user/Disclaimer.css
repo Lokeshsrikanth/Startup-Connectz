@@ -1,0 +1,101 @@
+/* Overlay for the Disclaimer */
+.disclaimer-overlay67 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6); /* Semi-transparent background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999; /* Ensure it is on top */
+}
+
+/* Disclaimer Modal */
+.disclaimer-modal67 {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 60%;
+  max-width: 300px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  position: relative;
+  margin: 10px;
+}
+
+/* Disclaimer Content */
+.disclaimer-content67 {
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Close Button */
+.close-btn67 {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.close-btn67:hover {
+  color: #ff6600;
+}
+
+/* Know More Button */
+.know-more-btn67 button {
+  background-color: lightblue;
+  padding: 5px;
+  border-radius: 4px;
+  animation: contact-us 1.2s infinite linear;
+  font-size: 14px;
+}
+
+/* Animation for Know More Button */
+@keyframes contact-us {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .disclaimer-modal67 {
+    padding: 15px;
+    width: 95%;
+    max-width: none;
+  }
+
+  .disclaimer-content67 {
+    font-size: 12px;
+  }
+
+  .know-more-btn67 button {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+
+  .close-btn67 {
+    font-size: 18px;
+  }
+}
+
+/* Desktop View */
+@media (min-width: 769px) {
+  .disclaimer-modal67 {
+    padding: 30px;
+    width: 60%;
+  }
+
+  .know-more-btn67 button {
+    font-size: 16px;
+    padding: 5px 10px;
+  }
+
+  .disclaimer-content67 {
+    font-size: 16px;
+  }
+}

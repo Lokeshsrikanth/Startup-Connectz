@@ -1,0 +1,138 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom right, #ffffff, #fdfdfd);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.login-container {
+  width: 90%; /* Adjust width for smaller screens */
+  max-width: 350px; /* Maintain maximum width */
+  padding: 40px;
+  background: #1e3c72; /* Dark blue */
+  color: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 40px 10px 10px;
+  border: none;
+  border-radius: 5px;
+  background: #ffffff; /* Lighter blue */
+  color: black; /* Update text color for better visibility */
+  font-size: 14px;
+  outline: none;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .login-container {
+    padding: 20px; /* Reduce padding for smaller screens */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* Adjust shadow for smaller screens */
+  }
+
+  .login-container h2 {
+    font-size: 18px; /* Reduce font size for smaller screens */
+  }
+
+  .input-group input {
+    padding: 8px 35px 8px 8px; /* Adjust padding for smaller screens */
+    font-size: 13px; /* Slightly smaller font */
+  }
+}
+
+.input-group .icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ffffff;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: #5176c8; /* Blue button color */
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #3e5ab0; /* Slightly darker blue on hover */
+}
+
+.lost-password {
+  display: block; /* Place the lost password link on a new line */
+  margin-top: 15px; /* Add spacing from the form */
+  font-size: 13px;
+  color: #ffffff;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.lost-password:hover {
+  color: #ff4e50; /* Highlight effect */
+}
+
+.error-message {
+  color: #ff4e50; /* Vivid red color */
+  font-size: 13px;
+  margin-top: 10px;
+  margin-bottom: 10px; /* Add space below error messages */
+  text-align: left; /* Align text left if needed */
+}
+
+.error-message span {
+  display: block; /* Ensure each error appears on a new line */
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+  .input-group .icon {
+    right: 8px; /* Adjust icon position for smaller screens */
+  }
+
+  .login-btn {
+    font-size: 14px; /* Slightly smaller button text */
+    padding: 8px; /* Reduce padding for smaller screens */
+  }
+
+  .lost-password {
+    font-size: 12px; /* Reduce font size for smaller screens */
+    margin-top: 10px; /* Adjust spacing */
+  }
+
+  .error-message {
+    font-size: 12px; /* Smaller error message text */
+    margin-top: 8px; /* Adjust spacing for smaller screens */
+  }
+}

@@ -1,0 +1,128 @@
+/* homepage.css */
+
+/* Container Styling */
+.admin222 {
+  max-width: 900px; /* Increased container width */
+  height: auto; /* Allow height to adjust dynamically */
+  margin: 30px auto; /* Center the container */
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  font-family: 'Georgia', serif;
+  overflow-x: hidden; /* Prevent horizontal scrolling */
+  overflow-y: auto; /* Allow vertical scrolling when necessary */
+  
+}
+
+/* Header Styling */
+.header222 {
+  text-align: center;
+  color: #333;
+  font-size: 32px; /* Increased font size */
+  font-weight: 700;
+  margin-bottom: 40px;
+
+}
+
+/* Group Styling */
+.group222 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Distribute space between elements */
+  margin-bottom: 20px;
+  flex-wrap: wrap; /* Allow wrapping for smaller screens */
+}
+
+.group222 h3 {
+  font-size: 20px; /* Increased font size */
+  color: #333;
+  margin: 0 15px 0 0;
+  flex: 0 0 275px; /* Adjusted width */
+  text-align: left;
+ 
+}
+
+.group222 label {
+  font-size: 14px;
+  color: #555;
+  margin-right: 15px;
+  flex: 1;
+}
+
+/* Input Fields */
+.field222 {
+  flex: 2;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px; /* Adjusted font size */
+  color: #333;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.field222:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Button Styling */
+.button222 {
+  width: 100%;
+  max-width: 300px; /* Limit button width */
+  padding: 15px;
+  background-color: #2241cf;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin: 20px auto;
+  display: block;
+}
+
+.button222:hover {
+  background-color: #0056b3;
+  transform: translateY(-3px);
+}
+
+.button222:active {
+  background-color: #004085;
+  transform: translateY(0);
+}
+
+/* Status Message */
+p {
+  font-size: 16px;
+  color: #28a745;
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .admin222 {
+    padding: 20px;
+  }
+
+  .group222 {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .group222 h3 {
+    margin-bottom: 10px;
+    text-align: left;
+    flex: none;
+  }
+
+  .field222 {
+    width: 100%;
+  }
+}

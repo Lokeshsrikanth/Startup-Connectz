@@ -1,0 +1,847 @@
+.registration-container556 {
+  width: 100%;
+  font-family: 'Georgia';
+  margin-right: 5px;
+  margin-left: 5px;
+}
+
+.right-panel556 {
+  background-color: #ececec;
+  width: 50%;
+}
+
+.header556 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ece9ff;
+  padding: 10px 20px;
+}
+
+.header556 .logo556 img {
+  width: 100px;
+  mix-blend-mode: difference;
+}
+
+.header556 .search-bar556 input {
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+.form-group556 input{
+  border: none;
+  height: 40px;
+  width: 200px;
+}
+
+.header556 .search-bar556 button {
+  padding: 6px;
+  background-color: #ccc;
+  border: none;
+  cursor: pointer;
+}
+
+.header556 .language-toggle556 button {
+  background-color: #5a69ff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header556 {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header556 .logo556 img {
+    width: 80px;
+    margin-bottom: 10px;
+  }
+
+  .header556 .search-bar556,
+  .header556 .language-toggle556 {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .header556 .search-bar556 input {
+    width: calc(100% - 80px);
+    margin-right: 10px;
+  }
+
+  .header556 .search-bar556 button {
+    width: 70px;
+  }
+
+  .registration-container556 {
+    padding: 10px;
+  }
+
+  .right-panel556 {
+    width: 100%;
+    padding: 10px;
+  }
+}
+
+@media (min-width: 769px) {
+  .right-panel556 {
+    width: 50%;
+  }
+}
+
+  
+  /* General Styling */
+.header556 .nav-buttons556 button {
+  background-color: #5a69ff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  margin-left: 10px;
+}
+
+.navbar556 {
+  display: flex;
+  justify-content: center;
+  background-color: #f1f1f1;
+  padding: 10px 0;
+}
+
+.navbar556 a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.form-container556 {
+  display: flex;
+  padding: 20px;
+}
+
+.left-section556 {
+  text-align: center;
+  width: 40%;
+  background-color: #ffffff;
+  padding: 50px 30px 50px 30px;
+  border-right: 1px solid #ddd;
+}
+
+.left-section556 h2 {
+  color: #333;
+}
+
+.google-login556 {
+  background-color: rgb(228, 136, 111);
+  cursor: pointer;
+  padding: 10px;
+  height: 50px;
+  width: 300px;
+  text-align: center;
+  border: none;
+  font-size: medium;
+  color: white;
+  margin: 10px 0;
+  box-shadow: 2px 2px rgb(194, 178, 173);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header556 .nav-buttons556 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar556 {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+  }
+
+  .navbar556 a {
+    margin: 5px 0;
+  }
+
+  .form-container556 {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .left-section556 {
+    width: 100%;
+    padding: 20px;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .google-login556 {
+    width: 100%;
+    font-size: small;
+    box-shadow: none;
+  }
+}
+
+@media (min-width: 769px) {
+  /* Ensures desktop-specific styles remain unaffected */
+  .form-container556 {
+    flex-direction: row;
+  }
+
+  .left-section556 {
+    width: 40%;
+  }
+}
+
+/* General Styling */
+.google-login556:hover {
+  background-color: rgb(236, 92, 60);
+  transition-duration: 0.4s;
+}
+
+.gst-banner556 {
+  cursor: pointer;
+  background-color: #91ff73;
+  box-shadow: 2px 2px #4b7241;
+  padding: 10px;
+  height: 50px;
+  width: 300px;
+  text-align: center;
+  border: none;
+  font-size: medium;
+  color: rgb(0, 0, 0);
+  margin: 10px 0;
+}
+
+.gst-banner556:hover {
+  background-color: #70e450;
+  transition-duration: 0.4s;
+}
+
+.right-section556 {
+  width: 100%;
+  text-align: center;
+}
+
+.right-section556 h2 {
+  margin: 30px 0;
+}
+
+.form-group556 {
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+table td {
+  width: 200px;
+  border: none;
+}
+
+table tr {
+  row-gap: 2px;
+}
+
+table {
+  border: none;
+  margin-left: 80px;
+}
+
+#name556 {
+  margin-left: 40px;
+}
+
+#email556 {
+  margin-top: 30px;
+  margin-left: 40px;
+}
+.login-button556{
+  margin-top: 20px;
+  height: 50px;
+  width: 250px;
+  background-color: rgb(13, 170, 13);
+  color: white;
+  border: none;
+  border-radius: 10px;
+
+}
+
+#password556 {
+  width: 200px;
+  margin-left: 20px;
+}
+
+#confirmPassword556 {
+  margin-left: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .gst-banner556 {
+    width: 100%;
+    font-size: small;
+    height: auto;
+    padding: 15px;
+    box-shadow: none;
+  }
+
+  .right-section556 {
+    padding: 10px;
+  }
+
+  table {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  table td {
+    width: 100%;
+    text-align: left;
+    padding: 5px;
+  }
+
+  table tr {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+  }
+
+  #name556,
+  #email556,
+  #password556,
+  #confirmPassword556 {
+    width: 100%;
+    margin: 10px 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .form-group556 {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+}
+
+@media (min-width: 769px) {
+  /* Ensure desktop-specific styles remain */
+  table {
+    margin-left: 80px;
+  }
+
+  table td {
+    width: 200px;
+  }
+
+  table tr {
+    row-gap: 2px;
+  }
+
+  #name556 {
+    margin-left: 40px;
+  }
+
+  #email556,
+  #password556 {
+    margin-right: 108px;
+  }
+
+  #confirmPassword556 {
+    margin-left: 15px;
+  }
+}
+
+  /* General Styling */
+.form-556 input,
+.form-556 textarea {
+  padding: 5px;
+  height: 30px;
+  width: 200px;
+  border: none;
+  box-shadow: 1px 1px rgb(193, 193, 193);
+}
+
+/* Style for the user type dropdown */
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  background-color: #fafafa;
+  transition: border-color 0.3s ease;
+}
+
+/* Focus effect */
+select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Style for options within the dropdown */
+select option {
+  padding: 10px;
+}
+
+/* Optional: Add spacing between dropdown options */
+select option:nth-child(1) {
+  margin-bottom: 8px;
+}
+select option:nth-child(2) {
+  margin-bottom: 8px;
+}
+select option:nth-child(3) {
+  margin-bottom: 8px;
+}
+
+
+.right-cover556 {
+  background-color: #ece9ff;
+  width: 50%;
+  border-radius: 15px;
+  margin-left: 50px;
+  padding-bottom: 50px;
+  box-shadow: 2px 2px rgb(231, 204, 255);
+}
+
+.register-button556 {
+  width: 200px;
+  height: 40px;
+  background-color: #5a69ff;
+  color: white;
+  border: none;
+  box-shadow: 2px 2px #484c74;
+  border-radius: 5px;
+  font-size: medium;
+}
+
+.footer556 {
+  background-color: #a5abff;
+  padding: 20px 0;
+}
+
+a {
+  color: rgb(0, 0, 0);
+}
+
+#title_logo556 {
+  padding-right: 20px;
+  mix-blend-mode: difference;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .form-556 input,
+  .form-556 textarea,
+  .form-556 select {
+    width: 100%;
+    box-shadow: none;
+    margin-bottom: 15px;
+  }
+
+  .right-cover556 {
+    width: 100%;
+    margin-left: 0;
+    padding: 20px;
+    box-shadow: none;
+  }
+
+  .register-button556 {
+    width: 100%;
+    box-shadow: none;
+  }
+
+  .footer556 {
+    text-align: center;
+  }
+
+  #title_logo556 {
+    width: 100%;
+    padding-right: 0;
+  }
+}
+
+@media (min-width: 769px) {
+  /* Ensure desktop-specific styles remain intact */
+  .form-556 input,
+  .form-556 textarea {
+    width: 200px;
+  }
+
+  .form-556 select {
+    width: 210px;
+  }
+
+  .right-cover556 {
+    width: 50%;
+    margin-left: 50px;
+  }
+
+  .register-button556 {
+    width: 200px;
+  }
+}
+/* General Styles */
+.verify-button556 {
+  background-color: #70e450;
+  border-radius: 20px;
+  height: 40px;
+  width: 20%;
+  cursor: pointer;
+}
+
+.resend-button123556 {
+  height: 40px;
+  width: 20%;
+  color: black;
+  background: transparent;
+  border: 1px solid black;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.resend-button123556:hover {
+  transform: scale(1.05);
+  transition-duration: 0.25s;
+}
+
+#otp556 {
+  height: 50px;
+  width: 300px;
+  text-align: center;
+  font-size: medium;
+  border-radius: 20px;
+}
+
+#otp-p556 {
+  margin-top: 20px;
+  text-align: center;
+}
+
+#otp-556 {
+  color: green;
+  margin-top: 10px;
+  margin-left: 20px;
+}
+
+.btn-login556 {
+  height: 30px;
+  width: 100px;
+  margin-top: 20px;
+  background-color: #56dd30;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .verify-button556,
+  .resend-button123556 {
+    width: 80%;
+    height: 45px;
+    font-size: 1rem;
+  }
+
+  #otp556 {
+    width: 80%;
+    font-size: 1rem;
+  }
+
+  .btn-login556 {
+    width: 80%;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  #otp-556 {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  #otp-p556 {
+    font-size: 1rem;
+    margin: 15px 0;
+  }
+}
+
+@media (min-width: 769px) {
+  .verify-button556 {
+    width: 15%;
+  }
+
+  .resend-button123556 {
+    width: 15%;
+  }
+
+  #otp556 {
+    width: 300px;
+  }
+
+  .btn-login556 {
+    width: 100px;
+  }
+}
+
+/* old code only desktop
+
+.registration-container556 {
+  width: 100%;
+  font-family:'Georgia';
+  margin-right: 5px;
+  margin-left: 5px;
+  
+}
+.right-panel556{
+  background-color: #ececec;
+  width: 50%;
+}
+.header556 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ece9ff;
+  padding: 10px 20px;
+}
+
+.header556 .logo556 img {
+  width: 100px;
+  mix-blend-mode: difference;
+}
+
+.header556 .search-bar556 input {
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.header556 .search-bar556 button {
+  padding: 6px;
+  background-color: #ccc;
+  border: none;
+  cursor: pointer;
+}
+
+.header556 .language-toggle556 button {
+  background-color: #5a69ff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+.header556 .nav-buttons556 button {
+  background-color: #5a69ff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  margin-left: 10px;
+}
+
+.navbar556 {
+  display: flex;
+  justify-content: center;
+  background-color: #f1f1f1;
+  padding: 10px 0;
+}
+
+.navbar556 a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.form-container556 {
+  display: flex;
+  padding: 20px;
+}
+
+.left-section556 {
+  text-align: center;
+  width: 40%;
+  background-color: #ffffff;
+  padding-top: 50px;
+  padding-left: 30px;
+  padding-right: 50px;
+  border-right: 1px solid #ddd;
+}
+
+.left-section556 h2 {
+  color: #333;
+}
+
+.google-login556 {
+  background-color: rgb(228, 136, 111);
+  cursor: pointer;
+  padding: 10px;
+  height: 50px;
+  width: 300px;
+  text-align: center;
+  border: none;
+  font-size: medium;
+  color: white;
+  margin: 10px 0;
+  box-shadow: 2px 2px rgb(194, 178, 173);
+}
+.google-login556:hover{
+background-color: rgb(236, 92, 60);
+transition-duration: 0.4s;
+}
+
+.gst-banner556 {
+  cursor: pointer;
+  background-color: #91ff73;
+  box-shadow: 2px 2px #4b7241;
+  padding: 10px;
+  height: 50px;
+  width: 300px;
+  text-align: center;
+  border: none;
+  font-size: medium;
+  color: rgb(0, 0, 0);
+  margin: 10px 0;
+}
+.gst-banner556:hover{
+background-color: #70e450;
+transition-duration: 0.4s;
+
+}
+
+.right-section556 {
+  width: 100%;
+  text-align: center;
+}
+
+.right-section556 h2 {
+  margin-bottom: 30px;
+  margin-top: 30px
+}
+
+.form-group556 {
+  margin-bottom: 40px;
+  text-align: left;
+}  
+
+table td{
+  width: 200px;
+  border: none;
+}
+table tr{
+  row-gap: 2px;
+}
+table{
+  border: none;
+  margin-left: 80px;
+}
+#name556{
+  margin-left: 40px;
+}
+#email556{
+  margin-top: 30px;
+  margin-right: 108px;
+  width: 200px;
+}
+#password556{
+  width:200px;
+  margin-right: 108px;
+}
+#confirmPassword556{
+  margin-left: 15px;
+}
+.form-556 input, textarea{
+  padding: 5px 5px 5px 5px;
+  height: 30px;
+  width: 200px;
+  border: none;
+  box-shadow: 1px 1px rgb(193, 193, 193);
+}
+.form-556 select{
+  padding: 5px 5px 5px 5px;
+  height: 40px;
+  width: 210px;
+  border: none;
+  background-color: white;
+  box-shadow: 1px 1px rgb(193, 193, 193);
+  border-radius: 5px;
+}
+.right-cover556{
+background-color: #ece9ff;
+width:50%;
+border-radius: 15px;
+margin-left: 50px;
+padding-bottom: 50px;
+box-shadow: 2px 2px rgb(231, 204, 255);
+}
+.register-button556{
+width: 200px;
+height: 40px;
+background-color: #5a69ff;
+color: white;
+border: none;
+box-shadow: 2px 2px #484c74;
+border-radius: 5px;
+font-size: medium;
+}
+
+.footer556{
+background-color: #a5abff;
+Padding: 20px 0px 20px 0px;
+}
+
+a{
+color: rgb(0, 0, 0);
+}
+
+#title_logo556{
+padding-right: 20px;
+mix-blend-mode: difference;
+}
+.verify-button556{
+background-color: #70e450;
+border-radius: 20px;
+height: 40px;
+width: 20%;
+}
+.resend-button123556{
+height: 40px;
+width: 20%;
+color: black;
+background: transparent;
+border: 1px solid black;
+border-radius: 25px;
+}
+.resend-button123556:hover{
+transform: scale(1.05);
+transition-duration: 0.25s;
+}
+#otp556{
+height: 50px;
+width: 300px;
+text-align: center;
+font-size: medium;
+border-radius: 20px;
+}
+#otp-p556{
+margin-top: 20px;
+text-align: center;
+}
+#otp-556{
+color: green;
+margin-top: 10px;
+margin-left: 20px;
+}
+.btn-login556{
+height: 30px;
+width: 100px;
+margin-top: 20px;
+background-color: #56dd30;
+border: none;
+border-radius: 15px;
+}
+
+*/
+

@@ -1,0 +1,77 @@
+.settings-containerlk1 {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .settings-containerlk1 h1 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .settings-formlk1 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .settings-formlk1 label {
+    font-size: 1rem;
+    color: #555;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .settings-formlk1 input {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s ease-in-out;
+  }
+  
+  .settings-formlk1 input:focus {
+    border-color: #007bff;
+    outline: none;
+  }
+  
+  .save-btnlk1 {
+    padding: 12px 20px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+  }
+  
+  .save-btnlk1:hover {
+    background-color: #0056b3;
+  }
+  
+  @media (max-width: 600px) {
+    .settings-containerlk1 {
+      padding: 15px;
+    }
+  
+    .settings-containerlk1 h1 {
+      font-size: 1.5rem;
+    }
+  
+    .settings-formlk1 input {
+      font-size: 0.9rem;
+    }
+  
+    .save-btnlk1 {
+      font-size: 0.9rem;
+    }
+  }
+  

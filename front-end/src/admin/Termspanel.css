@@ -1,0 +1,142 @@
+/* General styling for the admin panel container */
+.admin-panel122 {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Styling for form groups (input, textarea containers) */
+  .form-group122{
+    margin-bottom: 25px;
+  }
+  
+  /* Styling for input and textarea elements */
+  input, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  /* Focus effect for input and textarea */
+  input:focus, textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+  }
+  
+  /* Button styling */
+  button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    
+  }
+  
+  /* Styling for the submit button */
+  .submit-btn122 {
+    background-color: #007bff;
+    color: #fff;
+    margin-top: 20px;
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+  
+  /* Hover effect for the submit button */
+  .submit-btn122:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+  }
+  
+  /* Styling for the Add New Section button */
+  .add-section-btn122 {
+    background-color: #28a745;
+    color: white;
+    margin-top: 25px;
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 6px;
+  }
+  
+  /* Hover effect for the Add New Section button */
+  .add-section-btn122:hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+  }
+  
+  /* Styling for the Remove Section button */
+  .remove-section-btn122 {
+    background-color: #dc3545;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 15px;
+    font-size: 1rem;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  
+  /* Hover effect for the Remove Section button */
+  .remove-section-btn122:hover {
+    background-color: #c82333;
+    transform: translateY(-2px);
+  }
+  
+  /* Section form styling */
+  .section-form122 {
+    margin-bottom: 30px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* Spacing for labels */
+  label {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+    display: block;
+  }
+  
+  /* Styling for the container of the terms content */
+  .terms-content-container {
+    margin-bottom: 40px;
+  }
+  
+  /* Basic text formatting */
+  h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  h3 {
+    font-size: 1.5rem;
+    color: #444;
+    margin-bottom: 15px;
+  }
+  
+  p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 15px;
+  }
+  
+  /* Adding a slight hover effect for textareas for better user experience */
+  textarea:hover {
+    border-color: #007bff;
+  }
+  

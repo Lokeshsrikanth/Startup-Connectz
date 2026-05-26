@@ -1,0 +1,260 @@
+/* General container styles */
+.admin-panel-container-H11 {
+  width: 90%;
+  height: 70%;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f4f7f6; /* Lighter background for better contrast */
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Section styles */
+.admin-section-H11 {
+  margin-bottom: 30px;
+}
+
+/* Heading styles */
+.admin-panel-container-H11 h2,
+.admin-section-H11 h3 {
+  color: #2c3e50;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Input and textarea styles */
+.admin-input-H11 input,
+.admin-input-H11 textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  box-sizing: border-box;
+  background-color: #fff;
+  transition: border 0.3s ease;
+}
+
+.admin-input-H11 input:focus,
+.admin-input-H11 textarea:focus {
+  border-color: #9b59b6; /* Purple focus color */
+  outline: none;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .admin-panel-container-H11 {
+    width: 100%;
+    height: auto;
+    padding: 15px;
+  }
+
+  .admin-panel-container-H11 h2,
+  .admin-section-H11 h3 {
+    font-size: 1.5rem;
+  }
+
+  .admin-input-H11 input,
+  .admin-input-H11 textarea {
+    font-size: 1rem;
+    padding: 8px;
+  }
+}
+
+/* Desktop view (by default) */
+@media (min-width: 769px) {
+  .admin-panel-container-H11 {
+    width: 80%;
+    height: 80%;
+    padding: 25px;
+  }
+
+  .admin-panel-container-H11 h2,
+  .admin-section-H11 h3 {
+    font-size: 2.2rem;
+  }
+
+  .admin-input-H11 input,
+  .admin-input-H11 textarea {
+    font-size: 1.1rem;
+  }
+}
+/* Button styles */
+.admin-add-button-H11,
+.admin-update-button-H11,
+.admin-delete-button-H11,
+.admin-save-button-H11 {
+  padding: 8px 16px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  border: none;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Color variations for different buttons */
+.admin-add-button-H11 {
+  background: linear-gradient(135deg, #ff7e5f, #feb47b); /* Orange gradient */
+}
+
+.admin-add-button-H11:hover {
+  background: linear-gradient(135deg, #feb47b, #ff7e5f);
+  transform: scale(1.1);
+}
+
+.admin-update-button-H11 {
+  background: linear-gradient(135deg, #4caf50, #81c784); /* Green gradient */
+}
+
+.admin-update-button-H11:hover {
+  background: linear-gradient(135deg, #81c784, #4caf50);
+  transform: scale(1.1);
+}
+
+.admin-delete-button-H11 {
+  background: linear-gradient(135deg, #e74c3c, #f44336); /* Red gradient */
+}
+
+.admin-delete-button-H11:hover {
+  background: linear-gradient(135deg, #f44336, #e74c3c);
+  transform: scale(1.1);
+}
+
+.admin-save-button-H11 {
+  background: linear-gradient(135deg, #3498db, #8e44ad); /* Blue gradient */
+}
+
+.admin-save-button-H11:hover {
+  background: linear-gradient(135deg, #8e44ad, #3498db);
+  transform: scale(1.1);
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .admin-add-button-H11,
+  .admin-update-button-H11,
+  .admin-delete-button-H11,
+  .admin-save-button-H11 {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Desktop view (by default) */
+@media (min-width: 769px) {
+  .admin-add-button-H11,
+  .admin-update-button-H11,
+  .admin-delete-button-H11,
+  .admin-save-button-H11 {
+    padding: 8px 16px;
+    font-size: 1rem;
+  }
+}
+
+/* Card and slide styles */
+.admin-card-H11,
+.admin-slide-H11 {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.admin-card-H11 input,
+.admin-slide-H11 input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+}
+
+.admin-card-H11 textarea,
+.admin-slide-H11 textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+/* Input focus and hover effects */
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #9b59b6; /* Purple border on focus */
+}
+
+/* Button hover */
+button:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+}
+
+/* Responsive Design for Small Screens */
+@media (max-width: 768px) {
+  .admin-panel-container-H11 {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .admin-card-H11,
+  .admin-slide-H11 {
+    padding: 15px;
+    margin-bottom: 15px;
+  }
+
+  .admin-card-H11 input,
+  .admin-slide-H11 input,
+  .admin-card-H11 textarea,
+  .admin-slide-H11 textarea {
+    font-size: 0.95rem; /* Slightly reduced font size */
+    padding: 8px;
+  }
+
+  .admin-add-button-H11,
+  .admin-update-button-H11,
+  .admin-delete-button-H11,
+  .admin-save-button-H11 {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Desktop view (by default) */
+@media (min-width: 769px) {
+  .admin-panel-container-H11 {
+    width: 80%;
+    padding: 20px;
+  }
+
+  .admin-card-H11,
+  .admin-slide-H11 {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  .admin-card-H11 input,
+  .admin-slide-H11 input,
+  .admin-card-H11 textarea,
+  .admin-slide-H11 textarea {
+    font-size: 1rem; /* Default font size */
+    padding: 10px;
+  }
+
+  .admin-add-button-H11,
+  .admin-update-button-H11,
+  .admin-delete-button-H11,
+  .admin-save-button-H11 {
+    padding: 8px 16px;
+    font-size: 1rem;
+  }
+}

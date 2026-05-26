@@ -1,0 +1,659 @@
+
+
+.header123 {
+  background-color: #002366;
+  display: flex;
+  height: 200px;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  color: #D3D3D3;
+  margin-bottom: 0;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .header123 {
+    flex-direction: column; /* Stack items vertically */
+    height: auto; /* Adjust height to content */
+    padding: 10px; /* Reduce padding */
+    width: 520px;
+    text-align: center; /* Center-align content */
+  }
+}
+
+/* Desktop View */
+@media (min-width: 769px) {
+  .header123 {
+    flex-direction: row; /* Maintain horizontal layout */
+    height: 100px; /* Keep fixed height */
+    padding: 10px 20px; /* Maintain original padding */
+  }
+}
+
+/* General Styles */
+/* Common Styles */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  margin-right: 10px;
+  mix-blend-mode: difference;
+}
+
+.logo-text h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.logo-text p {
+  font-size: 12px;
+  margin: 0;
+  color: rgb(118, 118, 118);
+}
+
+.search-bar13 {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border: none;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.search-bar13 input {
+  background-color: #fff;
+  padding-left: 10px;
+  border: none;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border: none;
+}
+
+.voice-search,
+.search-button {
+  border: none;
+  cursor: pointer;
+  background-color: transparent;
+}
+
+.voice-search img,
+.search-button img {
+  transition: transform 0.25s ease;
+}
+
+.voice-search img:hover,
+.search-button img:hover {
+  transform: scale(1.2);
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .logo img {
+    width: 60px;
+    height: 45px;
+    margin-right: 8px;
+  }
+
+  .logo-text h1 {
+    font-size: 16px;
+  }
+
+  .logo-text p {
+    font-size: 10px;
+    text-align: center;
+  }
+
+  .search-bar13 {
+    height: 40px;
+    width: 100px;
+    border-radius: 5px;
+  }
+
+  .search-bar13 input {
+    height: 33px;
+    width: 50px;
+  }
+
+  .voice-search img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .search-button img {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* Desktop View */
+@media (min-width: 769px) {
+  .logo img {
+    width: 100px;
+    height: 80px;
+  }
+
+  .search-bar13 {
+    height: 40px;
+    width: 290px;
+    border-radius: 20px;
+  }
+
+  .search-bar13 input {
+    height: 38px;
+    width: 200px;
+  }
+
+  .voice-search img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .search-button img {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+
+/* General Styles (Desktop View) */
+.menu-buttons {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+ 
+}
+
+.menu-button {
+  background-color: #c3ebed;
+  border: none;
+  color: black;
+  padding: 10px 20px;
+  margin-left: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.menu-button:hover {
+  background: linear-gradient(to left, white, rgb(148, 181, 242));
+  transition-duration: 0.25s;
+}
+
+.profile-pic {
+  margin-left: 25px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #d6d6d6;
+}
+
+.profile-pic img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+
+/* Mobile View (max-width: 768px) */
+@media (max-width: 768px) {
+  /* Adjust header styles */
+  .header123 {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    padding: 10px;
+    text-align: center;
+  }
+
+  /* Adjust logo styles */
+  .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+
+  .logo img {
+    width: 60px;
+    height: 40px;
+  }
+
+  /* Adjust search bar styles */
+  .search-bar13 {
+    width: 90%; /* Full width for mobile view */
+    margin: 10px 0;
+    padding: 0 10px;
+  }
+
+  .search-bar13 input {
+    width: 100%; /* Input stretches to fill search bar */
+  }
+
+  .voice-search,
+  .search-button {
+    width: 30px;
+    height: 30px;
+  }
+
+  /* Adjust menu button styles */
+  .menu-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 0px;
+     margin-left: 220px;
+     gap:5px;
+  }
+
+  .menu-button {
+    padding: 8px 16px;
+    margin-left: 10px;
+    font-size: 14px;
+    
+  }
+
+  /* Adjust profile picture styles */
+  .profile-pic {
+    width: 45px;
+    
+    height: 45px;
+    margin-top: 5px;
+    margin-left: 0px;
+    border: 1.5px solid #d6d6d6;
+  }
+}
+
+/* Existing header styles (logo, search bar, buttons) remain the same */
+
+/* New Navigation Bar styles */
+/* Desktop View (min-width: 769px) */
+@media (min-width: 769px) {
+  .nav-links {
+    display: flex;
+    justify-content: space-between;
+    background-color: #d8dde1; /* Light purple background */
+    padding: 5px 20px; /* Spacing around the links */
+    box-shadow: 0 2px 12px gray;
+    top: 0;
+    position: sticky;
+    z-index: 1000;
+  }
+
+  .nav-link {
+    background: none;
+    color: black;
+    font-family: 'Orbitron', sans-serif;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: color 0.3s, background-color 0.3s;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  .nav-link:focus {
+    background-color: #002366;
+    color: white;
+  }
+
+  .nav-link:hover {
+    background-color: #c3ebed;
+    color: black;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: color 0.3s, background-color 0.3s;
+    border-radius: 5px;
+  }
+
+  .nav-links:hover {
+    background-color: #f8f4f4;
+  }
+}
+
+/* Mobile View (max-width: 768px) - Hide the navigation */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* Hide the nav links on mobile */
+  }
+}
+
+  
+/* Default (Desktop View) */
+.notification-icon {
+  position: relative;
+  margin-left: 18px;
+}
+
+.notification-icon .fa-bell {
+  font-size: 24px; /* Adjust size as needed */
+  color: #ee7e07; /* Adjust color as needed */
+}
+
+.notification-icon:hover {
+  color: #007bff; /* Change color on hover */
+}
+
+.nav-link-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  padding: 10px;
+  width: 200px; /* Set a fixed width for the dropdown */
+}
+
+.dropdown-item {
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.dropdown-item:hover {
+  background-color: #f0f0f0;
+}
+
+/* Mobile View (max-width: 768px) */
+@media (max-width: 768px) {
+  .notification-icon .fa-bell {
+    font-size: 20px; /* Adjust font size for mobile */
+  }
+
+  .notification-icon:hover {
+    color: #007bff; /* Hover color for mobile */
+  }
+
+  .nav-link-dropdown {
+    position: absolute;
+    top: 60px; /* Position dropdown below the icon on mobile */
+    left: -10px; /* Adjust the position to fit on small screens */
+    width: 100%; /* Make dropdown width 100% to fit mobile screen */
+  }
+
+  .dropdown-menu {
+    position: static; /* Make dropdown static for mobile */
+    display: none; /* Initially hide the dropdown */
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    padding: 10px;
+  }
+
+  .nav-link-dropdown:hover .dropdown-menu {
+    display: block; /* Show the dropdown when hovering */
+  }
+
+  .dropdown-item {
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    text-align: center; /* Center-align text for better look on mobile */
+  }
+
+  .dropdown-item:hover {
+    background-color: #f0f0f0;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Hamburger Menu */
+  .hamburger {
+    display: block;
+    cursor: pointer;
+    z-index: 10; /* Ensure it's above the sidebar */
+    position: absolute; /* Fixed positioning to keep it in place */
+    top: 20px; /* Distance from the top */
+    left: 20px; /* Distance from the left side */
+  }
+
+  .hamburger .bar {
+    display: block;
+    width: 30px;
+    height: 4px;
+   
+    margin: 6px auto;
+    background-color: #b93723; /* Updated color for better visibility */
+    transition: all 0.3s ease; /* Smooth transitions for hover effects */
+  }
+
+  /* Sidebar (hidden by default in mobile view) */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px; /* Hidden offscreen by default */
+    width: 250px; /* Adjusted width for better usability */
+    height: 100%;
+    background-color: #333; /* Sidebar background color */
+    transition: left 0.3s ease; /* Smooth slide-in effect */
+    z-index: 9; /* Below the hamburger menu */
+    overflow-y: auto; /* Enable scrolling for long content */
+  }
+
+  /* Sidebar open state */
+  .sidebar.open {
+    left: 0; /* Bring sidebar into view */
+  }
+
+  /* Close button inside the sidebar */
+  .close-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    padding: 10px;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+  }
+
+  /* Sidebar links */
+  .sidebar-links {
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .sidebar-link {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding: 15px;
+    text-align: left;
+    cursor: pointer;
+    width: 100%;
+    text-decoration: none;
+  }
+
+  .sidebar-link:hover {
+    background-color: #444; /* Highlight on hover */
+  }
+
+  /* Dropdown menu styling */
+  .sidebar-link-dropdown .dropdown-menu {
+    display: none; /* Hidden by default */
+    background-color: #444; /* Dropdown menu background */
+    padding: 10px;
+  }
+
+  .sidebar-link-dropdown:hover .dropdown-menu {
+    display: block; /* Show dropdown menu on hover */
+  }
+
+  /* Dropdown item styling */
+  .dropdown-item {
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+  }
+
+  .dropdown-item:hover {
+    background-color: #555; /* Highlight dropdown items on hover */
+  }
+}
+
+/* Desktop View (hide sidebar and hamburger) */
+@media (min-width: 769px) {
+  .hamburger {
+    display: none; /* Hide hamburger menu */
+  }
+
+  .sidebar {
+    display: none; /* Hide sidebar on desktop */
+  }
+}
+
+
+
+
+/* Common Styles */
+.location-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.location-icon {
+  font-size: 2rem;
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.location-icon:hover {
+  transform: scale(1.2);
+  color: #ffffff;
+}
+
+.search-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.location-input {
+  width: 100%;
+  padding: 8px 14px;
+  border: 1px solid #040101;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.location-input:focus {
+  border-color: #5d65b4;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.5);
+}
+
+.suggestions-list {
+  margin-top: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background: white;
+}
+
+.suggestion-item {
+  padding: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.suggestion-item:hover {
+  background: #f7f7f7;
+  color: #0d0e0e;
+}
+
+.selected-location-input {
+  width: 100%;
+  padding: 8px 14px;
+  border: 1px solid #040101;
+  border-radius: 5px;
+  font-size: 14px;
+  background-color: #f7f7f7;
+  color: #333;
+  cursor: not-allowed;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .location-container {
+    flex-direction:row;
+    gap: 8px;
+    width: 30%;
+    margin-right:320px;
+    margin-bottom:10px;
+  }
+
+  .location-icon {
+    font-size: 1.8rem;
+  }
+
+  .location-input,
+  .selected-location-input {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .suggestion-item {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
+
+/* Desktop View */
+@media (min-width: 769px) {
+  .location-container {
+    flex-direction: row;
+    gap: 15px;
+    width: auto;
+  }
+
+  .location-icon {
+    font-size: 2rem;
+  }
+
+  .location-input,
+  .selected-location-input {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+
+  .suggestion-item {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

@@ -1,0 +1,501 @@
+/* Top Container */
+/* Button.css */
+.custom-button {
+  position: relative;
+  background-color: #052175;
+  height: 8rem; /* Adjusted for responsiveness */
+  width: 90%; /* Adjusted for responsiveness */
+  max-width: 78rem;
+  border: 1px solid transparent;
+  text-align: center;
+  padding: 0.75rem;
+  color: #f9fafb;
+  font-size: 3.25rem; /* Adjusted for responsiveness */
+  font-weight: 900;
+  overflow: hidden;
+  transition: all 0.5s;
+  text-decoration: underline;
+  text-underline-offset: 0.5rem;
+  border-top-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+  margin: 10px auto;
+}
+
+.custom-button:hover {
+  color: #919bc7;
+  border-color: #0818ca;
+  text-decoration-thickness: 0.125rem;
+  text-underline-offset: 1rem;
+}
+
+.custom-button:before,
+.custom-button:after {
+  content: '';
+  position: absolute;
+  border-radius: 9999px;
+  transition: all 0.5s;
+  z-index: 10;
+  filter: blur(0.375rem);
+}
+
+.custom-button:before {
+  width: 3rem;
+  height: 3rem;
+  top: 0.25rem;
+  right: 0.25rem;
+  background-color: #8b5cf6;
+}
+
+.custom-button:after {
+  width: 5rem;
+  height: 5rem;
+  top: 0.75rem;
+  right: 2rem;
+  background-color: #289cdb;
+}
+
+.custom-button:hover:before {
+  right: 3rem;
+  bottom: -2rem;
+  box-shadow: 20px 20px 20px 30px #a21caf;
+}
+
+.custom-button:hover:after {
+  right: -2rem;
+}
+
+/* Container for the overall layout */
+.startup-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Top Section - Banner */
+.start-img-container {
+  width: 100%;
+  text-align: center;
+}
+
+.start-img {
+  width: 100%;
+  height: auto;
+}
+
+/* Middle Section - Profile and Gallery */
+.startup-middle-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #f7f7f7;
+  flex-wrap: wrap; /* Make children wrap for smaller screens */
+}
+
+.startup-left-section,
+.startup-right-section {
+  width: 48%;
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px; /* Add spacing for stacked layout */
+}
+
+.startup-details-card,
+.startup-gallery-card {
+  background: linear-gradient(135deg, #d9e4f5, #a3c4f3);
+  padding: 20px;
+  border-top-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.startup-details-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.dipp-recognized {
+  background-color: #0793ab;
+  color: #ffffff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  width: fit-content;
+}
+
+.startup-description {
+  margin-bottom: 20px;
+}
+
+.startup-info-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.info-block {
+  width: 50%;
+  margin-bottom: 10px;
+}
+
+.info-title {
+  font-weight: bold;
+}
+
+.info-value {
+  display: block;
+}
+
+.gallery-placeholder {
+  background-color: #e9ecef;
+  padding: 40px;
+  text-align: center;
+  border: 2px dashed #ccc;
+  margin-bottom: 20px;
+}
+
+.join-date {
+  font-size: 14px;
+  color: #888;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .custom-button {
+    height: 3.5rem;
+    font-size: 1rem;
+  }
+
+  .startup-middle-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .startup-left-section,
+  .startup-right-section {
+    width: 100%;
+  }
+
+  .info-block {
+    width: 100%;
+  }
+
+  .gallery-placeholder {
+    padding: 20px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+
+  .startup-details-title {
+    font-size: 18px;
+  }
+}
+
+/* Default Styles (Desktop View) */
+.startup-bottom-section {
+  padding: 20px;
+  text-align: center;
+  width: 90%;
+  margin: 0 auto; /* Center the section horizontally */
+  margin-bottom: 20px; /* Adjusted to reduce space at the bottom */
+}
+
+.stages-grid {
+  display: flex;
+  justify-content: space-around; /* Space boxes evenly */
+  flex-wrap: wrap; /* Allow boxes to wrap on smaller screens */
+  margin-top: 20px; /* Spacing above the stages grid */
+}
+
+.stage-box {
+  width: 22%; /* Adjusted width for better spacing on smaller screens */
+  perspective: 1000px;
+  margin: 10px; /* Added margin for spacing between boxes */
+  transition: transform 0.5s; /* Smooth transition effect */
+}
+
+.stage-box-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.stage-box:hover .stage-box-inner {
+  transform: rotateY(180deg);
+}
+
+.stage-box-front,
+.stage-box-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 8px;
+  min-height: 150px; /* Ensures consistent height across boxes */
+}
+
+.stage-box-front {
+  background: linear-gradient(135deg, #d6e9f5, #a0c8f3);
+  color: black; /* Ensure text color contrasts with the background */
+}
+
+.stage-box-back {
+  background: linear-gradient(135deg, #B0E0E6, #F5F5F5);
+  color: black; /* Ensure text color contrasts with the background */
+  transform: rotateY(180deg);
+}
+
+/* Responsive Design for Mobile View */
+@media (max-width: 768px) {
+  .startup-bottom-section {
+    width: 100%; /* Full width for smaller screens */
+    padding: 10px;
+    margin-bottom: 10px; /* Adjust space at the bottom */
+  }
+
+  .stages-grid {
+    justify-content: center; /* Center items on smaller screens */
+  }
+
+  .stage-box {
+    width: 90%; /* Full width with margin for mobile view */
+    margin: 10px auto; /* Center the boxes and add spacing */
+  }
+
+  .stage-box-inner {
+    transition: transform 0.5s; /* Faster transition for mobile */
+  }
+
+  .stage-box-front,
+  .stage-box-back {
+    padding: 10px; /* Reduce padding for smaller screens */
+    min-height: 120px; /* Adjust height for better fit */
+    font-size: 14px; /* Smaller font size for mobile */
+  }
+}
+/* Default Styles (Desktop View) */
+
+/* Container setup */
+.parent-container {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  position: relative;
+  height: 40%;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.flip-card {
+  width: 300px;
+  height: 300px;
+  perspective: 1000px;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flip-card.active .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.flip-card-front {
+  background-color: #74ebd5;
+  color: black;
+}
+
+.flip-card-back p {
+  padding: 20px;
+}
+
+.flip-card-back {
+  background-color: #acb6e5;
+  color: white;
+  transform: rotateY(180deg);
+}
+
+.flip-card:nth-child(1) .flip-card-front {
+  background: linear-gradient(135deg, #d6e9f5, #a0c8f3);
+}
+
+.flip-card:nth-child(2) .flip-card-front {
+  background: linear-gradient(135deg, #cfe3f5, #9ab7e2);
+}
+
+.flip-card:nth-child(3) .flip-card-front {
+  background: linear-gradient(135deg, #b3d6f5, #8aaee2);
+}
+
+.flip-card:nth-child(4) .flip-card-front {
+  background: linear-gradient(135deg, #e1f2f5, #c2dff3);
+}
+
+/* Hide the inactive cards */
+.flip-card.inactive {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Center the active card */
+.flip-card.active {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  width: 300px;
+  height: 300px;
+}
+
+/* Floating Button */
+.statup-floating-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 200px;
+  height: 50px;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease;
+  mix-blend-mode: multiply;
+  animation: float 2s ease-in-out infinite;
+  border-radius: 25px;
+}
+
+/* Button Styles for all buttons */
+.statup-floating-btn-common {
+  width: 200px;
+  height: 50px;
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 20px;
+  font-size: 16px;
+}
+
+/* Specific button styles */
+.statup-floating-connect-btn,
+.statup-floating-pending-btn,
+.statup-floating-message-btn {
+  height: 40px;
+  width: 180px;
+  border-radius: 20px;
+  box-shadow: 0 10px 10px gray;
+  color:#0818ca;
+  margin-top: 50px;
+  margin-left: 30%;
+}
+
+/* Hover Effects */
+.statup-floating-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Floating Animation */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design for Mobile View */
+@media (max-width: 768px) {
+  /* Adjust parent container for mobile */
+  .parent-container {
+    flex-direction: column; /* Stack the cards vertically */
+    padding: 10px;
+    height: auto;
+  }
+
+  .flip-card {
+    width: 200px; /* Reduced size for mobile */
+    height: 200px;
+  }
+
+  .flip-card-inner {
+    transition: transform 0.5s; /* Faster transition for mobile */
+  }
+
+  /* Adjust the flipped card */
+  .flip-card.active {
+    width: 250px; /* Smaller size for active card */
+    height: 250px;
+  }
+
+  /* Adjust front and back card sizes */
+  .flip-card-front, .flip-card-back {
+    padding: 15px; /* Reduced padding */
+  }
+
+  .flip-card-back p {
+    font-size: 12px; /* Smaller font size */
+  }
+
+  /* Floating Button adjustment for mobile */
+  .statup-floating-btn {
+    bottom: 15px;
+    right: 15px;
+    width: 150px; /* Smaller width for mobile */
+    height: 40px;
+    font-size: 14px;
+  }
+
+  /* Adjust buttons inside the floating button */
+  .statup-floating-connect-btn,
+  .statup-floating-pending-btn,
+  .statup-floating-message-btn {
+    width: 160px; /* Adjust button width */
+  }
+
+  /* Mobile button styles */
+  .statup-floating-connect-btn,
+  .statup-floating-pending-btn,
+  .statup-floating-message-btn {
+    margin-left: 10%;
+  }
+}

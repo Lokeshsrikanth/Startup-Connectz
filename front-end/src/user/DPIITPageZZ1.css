@@ -1,0 +1,107 @@
+/* General Styles */
+.dpiit-page-ZZ1 {
+  font-family: 'Arial', sans-serif;
+  padding: 20px;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.dpiit-header-container-ZZ1 {
+  background: linear-gradient(135deg, #003366, #0066cc); /* Seamless gradient background */
+  padding: 50px 0;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dpiit-header-ZZ1 {
+  max-width: 1200px;
+  margin: 0 auto;
+  color: white;
+}
+
+.header-title-ZZ1 {
+  font-size: 36px;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.header-subtitle-ZZ1 {
+  font-size: 18px;
+  color: #e0e0e0;
+}
+
+.section-title-ZZ1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+.about-text-ZZ1, .eligibility-text-ZZ1 {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.benefits-list-ZZ1, .eligibility-list-ZZ1, .process-list-ZZ1 {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.benefit-item-ZZ1, .eligibility-item-ZZ1, .process-item-ZZ1 {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.benefit-item-ZZ1:hover, .eligibility-item-ZZ1:hover, .process-item-ZZ1:hover {
+  transform: scale(1.05);
+}
+
+.process-list-ZZ1 {
+  padding-left: 20px;
+}
+
+.dpiit-page-ZZ1 ul {
+  padding-left: 20px;
+  margin-bottom: 40px;
+}
+
+.dpiit-page-ZZ1 ol {
+  padding-left: 20px;
+  margin-bottom: 40px;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .dpiit-header-container-ZZ1 {
+    padding: 30px 0;
+  }
+
+  .header-title-ZZ1 {
+    font-size: 28px;
+  }
+
+  .header-subtitle-ZZ1 {
+    font-size: 16px;
+  }
+
+  .section-title-ZZ1 {
+    font-size: 24px;
+  }
+
+  .about-text-ZZ1, .eligibility-text-ZZ1 {
+    font-size: 14px;
+  }
+
+  .benefits-list-ZZ1, .eligibility-list-ZZ1, .process-list-ZZ1 {
+    padding-left: 15px;
+  }
+
+  .benefit-item-ZZ1, .eligibility-item-ZZ1, .process-item-ZZ1 {
+    font-size: 14px;
+  }
+}

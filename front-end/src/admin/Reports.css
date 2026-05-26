@@ -1,0 +1,527 @@
+/* General Styles */
+.reports-wrapper {
+  min-height: 100vh;
+  background-color: #f9fafb; /* Light gray background */
+  padding: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.reports-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.reports-container > *:not(:last-child) {
+  margin-bottom: 1.5rem;
+}
+
+/* Header Styles */
+.reports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Ensure alignment on smaller screens */
+  gap: 1rem;
+}
+
+.reports-title {
+  font-size: 1.75rem; /* Slightly larger for better emphasis */
+  font-weight: bold;
+  color: #374151;
+  text-align: center;
+}
+
+.reports-actions {
+  display: flex;
+  gap: 0.75rem; /* Consistent spacing between buttons */
+}
+
+.reports-actions button {
+  padding: 0.75rem 1.5rem; /* Increased padding for a more prominent look */
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease; /* Smooth animation for all properties */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.reports-actions button:hover {
+  transform: translateY(-3px); /* Add subtle elevation on hover */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Invite Button */
+.reports-invite-btn {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.reports-invite-btn:hover {
+  background-color: #2563eb;
+}
+
+/* New Project Button */
+.reports-new-project-btn {
+  background-color: #f3f4f6;
+  color: #4b5563;
+  border: 1px solid #d1d5db;
+  cursor: pointer;
+}
+
+.reports-new-project-btn:hover {
+  background-color: #e5e7eb;
+  border-color: #cbd5e1;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .reports-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .reports-title {
+    text-align: left;
+    font-size: 1.5rem;
+  }
+
+  .reports-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .reports-actions button {
+    width: 100%;
+  }
+}
+
+ /* Stats Cards */
+.reports-stats {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); /* Adjusted for better card sizes */
+  justify-content: center; /* Align cards centrally */
+  align-items: center;
+  padding: 1rem;
+}
+
+/* Individual Card Styles */
+.reports-card {
+  background-color: white;
+  border-radius: 0.75rem; /* Smoother corners */
+  width: 180px; /* Increased for better visibility */
+  height: 180px; /* Maintain square dimensions */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.25rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth animation */
+  cursor: pointer; /* Add pointer to indicate interactivity */
+}
+
+.reports-card:hover {
+  transform: translateY(-8px); /* Lift card on hover */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2); /* Enhanced shadow for hover */
+}
+
+/* Card Content */
+.reports-card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  text-align: center; /* Center-align content */
+}
+
+.reports-card-title {
+  font-size: 0.9rem;
+  color: #6b7280;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.reports-card-value {
+  font-size: 1.5rem; /* Increased for emphasis */
+  font-weight: 700;
+  color: #111827;
+  margin: auto 0;
+}
+
+.reports-card-change {
+  font-size: 0.85rem;
+  color: #4ade80; /* Green for positive change */
+  font-weight: 500;
+  text-align: right;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .reports-stats {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); /* Adjust for smaller screens */
+  }
+
+  .reports-card {
+    width: 140px;
+    height: 140px;
+    padding: 1rem;
+  }
+
+  .reports-card-title {
+    font-size: 0.8rem;
+  }
+
+  .reports-card-value {
+    font-size: 1.25rem;
+  }
+
+  .reports-card-change {
+    font-size: 0.75rem;
+  }
+}
+
+ /* Charts Section */
+.reports-chart {
+  background-color: white;
+  border-radius: 0.75rem; /* Smoother corners */
+  padding: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%; /* Responsive width */
+  max-width: 900px; /* Limit maximum width */
+  height: 350px; /* Increased height for more chart space */
+  margin: 0 auto; /* Center the chart */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effect */
+  padding-bottom: 100px;
+}
+
+.reports-chart:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Chart Title */
+.reports-chart-title {
+  font-size: 1rem; /* Slightly larger font size */
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #374151;
+  text-align: center;
+}
+
+/* Chart Content */
+.reports-chart-content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Browser Usage Section */
+.reports-browser {
+  background-color: rgb(255, 255, 255);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+  width: 44%;
+  max-width: 600px; /* Limit maximum width */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-top: 50px;
+  margin-right: 520px;
+  
+  
+}
+
+.reports-browser:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Browser Section Title */
+.reports-browser-title {
+  font-size: 1.125rem; /* Slightly larger font for emphasis */
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #374151;
+  text-align: center;
+}
+
+/* Browser Content Layout */
+.reports-browser-content {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem; /* Increased spacing */
+  justify-content: center; /* Center content */
+}
+
+/* Browser Chart */
+.reports-browser-chart {
+  width: 7rem;
+  height: 7rem;
+  border-radius: 50%;
+  border-top: 0.3rem solid #3b82f6;
+  border-right: 0.3rem solid #f59e0b;
+  border-bottom: 0.3rem solid #10b981;
+  border-left: 0.3rem solid #3eee3e;
+  animation: spin 3s linear infinite; /* Faster rotation */
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Browser List */
+.reports-browser-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.reports-browser-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.reports-browser-label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #111827;
+}
+
+.reports-browser-count {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .reports-chart {
+    width: 90%;
+    height: 300px;
+  }
+
+  .reports-browser {
+    width: 90%;
+    max-width: none;
+  }
+
+  .reports-browser-chart {
+    width: 6rem;
+    height: 6rem;
+  }
+
+  .reports-browser-title {
+    font-size: 1rem;
+  }
+
+  .reports-browser-label,
+  .reports-browser-count {
+    font-size: 0.875rem;
+  }
+}
+
+ /* Calendar and Real-Time Map Section */
+.reports-calendar{
+  background-color: rgb(255, 255, 255);
+  border-radius: 0.75rem; /* Smoother corners */
+  padding: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%; /* Flexible width */
+  max-width: 600px; /* Set maximum width */
+  margin: 1rem auto; /* Center alignment with margin for spacing */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effect */
+  margin-left: 5px;
+  
+  display: block;
+  
+  
+}
+
+.reports-calendar:hover
+ {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Section Titles */
+.reports-calendar-title
+ {
+  font-size: 1.125rem; /* Slightly larger for emphasis */
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #374151;
+  text-align: center;
+}
+
+/* Section Content */
+.reports-calendar-content
+ {
+  text-align: center;
+  color: #6b7280;
+  font-size: 1rem;
+  line-height: 1.5; /* Improved readability */
+}
+
+
+
+/* Animations */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .reports-calendar
+ {
+    max-width: 100%; /* Use full width on smaller screens */
+    padding: 1rem; /* Adjust padding for smaller containers */
+  }
+
+  .reports-calendar-title
+ {
+    font-size: 1rem;
+  }
+
+  .reports-calendar-content
+  {
+    font-size: 0.9rem;
+  }
+
+  .reports-realtime-spinner {
+    width: 3rem;
+    height: 3rem;
+  }
+}
+
+/* Base styles for the calendar container */
+.reports-calendar {
+  max-width: 400px;
+  
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* Header styles */
+.reports-calendar-title {
+  font-size: 1.25rem;
+  color: #4B5563;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Calendar content */
+.reports-calendar-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Calendar component customization */
+.react-calendar {
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #F9FAFB;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+/* Change the color of the numbers (dates) */
+.react-calendar__tile {
+  color: #4B5563; /* Default color for numbers */
+  font-weight: 500;
+}
+
+/* Highlight hover effect on calendar days */
+.react-calendar__tile:hover {
+  background-color: #E5E7EB;
+  border-radius: 50%;
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* Selected day styling */
+.react-calendar__tile--active {
+  background-color: #4F46E5;
+  color: white; /* Change the selected date number color */
+  border-radius: 50%;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+/* Number color for current day */
+.react-calendar__tile--now {
+  color: #10B981; /* Change current day number color (e.g., green) */
+  font-weight: bold;
+}
+
+/* Month and Year color customization */
+.react-calendar__navigation button {
+  color: #1F2937; /* Set color for month and year (default dark gray) */
+  font-size: 1rem; /* Adjust font size if necessary */
+  font-weight: bold;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.react-calendar__navigation button:hover {
+  color: #4F46E5; /* Hover effect color for the month/year */
+  transition: color 0.2s ease;
+}
+
+/* Animation for hover effect on the calendar container */
+.reports-calendar:hover {
+  transform: scale(1.02);
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Selected date display */
+.reports-calendar p {
+  font-size: 0.875rem;
+  color: #6B7280;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.reports-calendar p span {
+  font-weight: 500;
+  color: #374151;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 640px) {
+  .reports-calendar {
+    padding: 1rem;
+    max-width: 100%;
+  }
+
+  .reports-calendar-title {
+    font-size: 1rem;
+  }
+
+  .reports-calendar p {
+    font-size: 0.75rem;
+  }
+}
+
+

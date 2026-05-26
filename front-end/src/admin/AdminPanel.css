@@ -1,0 +1,417 @@
+/* General container styles */
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+}
+
+/* Sidebar Styles */
+.sidebar0000 {
+  width: 300px;
+  background: linear-gradient(135deg, #9c27b0, #f06292);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding-top: 50px;
+  height: 250%;
+  overflow-y: scroll; /* Enable scrolling if content exceeds height */
+  transition: transform 0.3s ease; /* Smooth transition for mobile view */
+}
+
+/* Sidebar hidden by default on mobile */
+.sidebar0000.hidden {
+  transform: translateX(-100%);
+}
+
+/* Ensure the scrollbar appears and matches the style */
+.sidebar0000::-webkit-scrollbar {
+  width: 8px;
+}
+
+.sidebar0000::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 4px;
+}
+
+.sidebar0000::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.sidebar0000 ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Sidebar Item Styles */
+.sidebar0000 li {
+  padding: 15px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Sidebar Item Hover Effect */
+.sidebar0000 li:hover {
+  background-color: #f8f8fa54;
+  transition: background-color 0.3s ease;
+}
+
+/* 3-dot button for mobile */
+.hamburger-btn {
+  display: none; /* Hidden by default */
+  background: none;
+  border: none;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .sidebar0000 {
+    width: 80%; /* Adjust width for mobile */
+    height: 100vh; /* Full-screen height for mobile */
+    position: fixed; /* Fix sidebar to the left side */
+    top: 0;
+    left: -100%; /* Initially hidden */
+  }
+
+  /* Show 3-dot button in mobile view */
+  .hamburger-btn {
+    display: block; /* Show hamburger button on mobile */
+  }
+
+  /* Main content styles */
+  .main-content {
+    flex: 1;
+    padding: 15px;
+    background-color: #ffffff;
+  }
+
+  /* Navbar Styles */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #9c27b0, #f06292);
+    padding: 10px 20px;
+    color: white;
+    width: 100%;
+    height: 80px;
+  }
+}
+
+/* Active Sidebar Item */
+.sidebar0000 li.active {
+  background: linear-gradient(135deg, #c2185b, #ec407a);
+  color: white;
+  transition: background 0.3s ease;
+}
+
+/* Sidebar Item Click Effect */
+.sidebar0000 li:active {
+  background: linear-gradient(135deg, #c2185b, #ec407a);
+  color: white;
+}
+
+/* Toggle Sidebar Visibility */
+@media screen and (max-width: 768px) {
+  .sidebar0000.hidden {
+    transform: translateX(-100%); /* Hide the sidebar */
+  }
+}
+
+/* Main Content Styles */
+.main-content {
+  flex: 1;
+  padding: 15px;
+  background-color: #ffffff;
+}
+
+.head22 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Navbar Styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #9c27b0, #f06292);
+  padding: 10px 20px;
+  color: white;
+  width: 100%;
+  height: 80px;
+}
+
+/* Responsive Search Input */
+.search-input {
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+}
+
+.welcome-message {
+  font-size: 14px;
+  padding-left: 550px;
+  padding-right: 20px;
+}
+
+.logo-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  padding-right: 5px;
+  margin-left: -5px;
+  object-fit: cover;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  /* Adjust Navbar */
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+    text-align: center;
+  }
+
+  /* Center Align Welcome Message */
+  .welcome-message {
+    font-size: 12px;
+    padding: 10px 0;
+  }
+
+  /* Adjust Main Content Padding */
+  .main-content {
+    padding: 10px;
+  }
+
+  /* Responsive Head22 */
+  .head22 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+}
+/* Content Area Styles */
+.content-area {
+  margin-top: 20px;
+}
+
+/* Sidebar Menu Item */
+.sidebar-menu ul li {
+  padding-left: 20px;
+  padding-right: 20px;
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+/* Submenu Item Styles */
+.sidebar0000 ul .payment-management-submenu li,
+.sidebar0000 ul .dropdown-menu li,
+.sidebar0000 ul .nested-dropdown li {
+  padding-left: 40px;
+  padding-right: 30px;
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+.sidebar0000 ul .payment-management-submenu,
+.sidebar0000 ul .dropdown-menu,
+.sidebar0000 ul .nested-dropdown {
+  padding-left: 20px;
+}
+
+.sidebar0000 .arrow {
+  margin-left: 15px;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  /* Sidebar Menu Item */
+  .sidebar-menu ul li {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  /* Submenu Item Styles */
+  .sidebar0000 ul .payment-management-submenu li,
+  .sidebar0000 ul .dropdown-menu li,
+  .sidebar0000 ul .nested-dropdown li {
+    padding-left: 20px;
+    padding-right: 15px;
+  }
+
+  .sidebar0000 ul .payment-management-submenu,
+  .sidebar0000 ul .dropdown-menu,
+  .sidebar0000 ul .nested-dropdown {
+    padding-left: 10px;
+  }
+
+  .sidebar0000 .arrow {
+    margin-left: 10px;
+  }
+}
+/* Platform Description */
+.platform-description {
+  margin: 30px auto;
+  padding: 25px 30px;
+  max-width: 900px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+  line-height: 1.8;
+  color: #333;
+}
+
+.platform-description p {
+  margin-bottom: 15px;
+  text-align: justify;
+  font-size: 16px;
+  color: #333;
+}
+
+.platform-description p:last-child {
+  margin-bottom: 0;
+}
+
+.platform-description h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #033c73;
+}
+
+.platform-description ul {
+  margin-top: 15px;
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.platform-description li {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  .platform-description {
+    padding: 15px;
+    max-width: 100%; /* Full width for mobile */
+  }
+
+  .platform-description h2 {
+    font-size: 18px; /* Smaller heading font size */
+  }
+
+  .platform-description p {
+    font-size: 14px; /* Smaller font size for paragraphs */
+  }
+
+  .platform-description li {
+    font-size: 14px; /* Adjust list item font size */
+  }
+}
+
+/* Services Header */
+.services-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.services-header h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.services-header p {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+/* Services Container */
+.services-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.service-card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 22%;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.service-icon {
+  font-size: 2rem;
+  color: #3498db;
+  margin-bottom: 10px;
+}
+
+.service-card h3 {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.service-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  /* Services Container */
+  .services-container {
+    flex-direction: column;
+    align-items: center; /* Center the service cards */
+    gap: 20px;
+  }
+
+  /* Service Cards */
+  .service-card {
+    width: 80%; /* Full width for mobile */
+    max-width: 350px; /* Max width for better layout */
+    margin: 0 auto; /* Center the cards */
+  }
+
+  /* Adjust Header Font Size */
+  .services-header h1 {
+    font-size: 1.5rem; /* Smaller header font size for mobile */
+  }
+
+  .services-header p {
+    font-size: 1rem; /* Adjust paragraph font size */
+  }
+
+  /* Service Card Text */
+  .service-card h3 {
+    font-size: 1rem; /* Slightly smaller font size */
+  }
+
+  .service-card p {
+    font-size: 0.85rem; /* Adjust paragraph font size */
+  }
+}

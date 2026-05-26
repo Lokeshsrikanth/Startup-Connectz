@@ -1,0 +1,181 @@
+/* Base Styles */
+.y002-table-container {
+  max-width: 100%;
+  margin: auto;
+  padding: 20px;
+  margin-left: 30px;
+  background-color: #f9f9f9;
+  font-family: 'Times New Roman', Times, serif;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading styling */
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Paragraph styling */
+p {
+  text-align: left;
+  color: #1e3888;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* Table Styles */
+.y002-regulations-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  margin-left: 5px;
+}
+
+/* Table header */
+.y002-regulations-table th {
+  background-color: #343a40;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  border: 2px solid #f8f2f3;
+  font-weight: bold;
+}
+
+/* Table cells */
+.y002-regulations-table td {
+  padding: 8px;
+  border: 1px solid #0e0f10;
+  color: #343a40;
+}
+
+/* Dropdown styling */
+.y002-regulations-table select {
+  padding: 8px;
+  margin: 10px 0;
+  border: 1px solid #330a4e;
+  border-radius: 4px;
+  background-color: #f8f9fa;
+  color: #495057;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.y002-regulations-table select:hover {
+  background-color: #e2e6ea;
+}
+
+/* Hover effects for rows */
+.y002-regulations-table tr:hover {
+  background-color: #f1f3f5;
+}
+
+/* Download Button Styles */
+.y002-download-btn {
+  display: flex;
+  align-items: center;
+  background-color: #7b90a7;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.y002-download-btn:hover {
+  background-color: #97a3af;
+  transform: scale(1.05);
+}
+
+/* Download logo */
+.y002-download-logo {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+
+/* Desktop-specific styles */
+@media (min-width: 1024px) {
+  .y002-table-container {
+    padding: 50px;
+    max-width: 1200px;
+  }
+
+  .y002-regulations-table th,
+  .y002-regulations-table td {
+    padding: 16px;
+  }
+
+  .y002-download-btn {
+    font-size: 16px;
+  }
+}
+
+/* Tablet-specific styles */
+@media (max-width: 1024px) {
+  .y002-regulations-table {
+    font-size: 15px;
+  }
+
+  .y002-download-btn {
+    padding: 8px 12px;
+    font-size: 15px;
+  }
+}
+
+/* Mobile-specific styles */
+@media (max-width: 768px) {
+  .y002-table-container {
+    padding: 20px;
+  margin-left: 35px;
+  margin-top: 25px;
+  width: 450px; 
+
+  }
+
+  .y002-regulations-table {
+    font-size: 14px;
+    width: 100%; /* Maintain table format */
+  }
+
+  .y002-regulations-table th,
+  .y002-regulations-table td {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .y002-download-btn {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .y002-regulations-table select {
+    width: 100%;
+    margin: 10px 0;
+  }
+}
+
+/* Extra small devices (smaller than 576px) */
+@media (max-width: 576px) {
+  .y002-table-container {
+    padding: 15px;
+  }
+
+  .y002-regulations-table {
+    font-size: 13px;
+    width: 100%; /* Maintain table format */
+  }
+
+  .y002-regulations-table th,
+  .y002-regulations-table td {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .y002-download-btn {
+    padding: 5px 8px;
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,257 @@
+/* InvestorRegistration.css */
+
+/* General Layout */
+.investor-registration5566 {
+  background-color: #f7f9fc;
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Progress Bar */
+.progress-bar5566 {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+ 
+}
+
+
+.progress-step5566 {
+  text-align: center;
+  flex: 1;
+  position: relative;
+}
+
+.progress-step5566 .circle5566 {
+  width: 30px;
+  height: 30px;
+  background-color: #c4d4e1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  font-size: 1rem;
+  color: #fff;
+  font-weight: bold;
+}
+
+.progress-step5566.active5566 .circle5566 {
+  background-color: #4a90e2;
+}
+
+.progress-step5566 p {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #333;
+  padding-left: 30px;
+}
+
+/* Form Content */
+.form-content5566 {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.input-field5566, .select-field5566 {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #c4d4e1;
+  border-radius: 4px;
+  transition: border-color 0.3s;
+  
+}
+
+.input-field5566:focus, .select-field5566:focus {
+  border-color: #4a90e2;
+}
+
+.select-field5566 {
+  background-color: #fff;
+  color: #333;
+}
+
+.error-message5566 {
+  color: #e74c3c;
+  font-size: 0.9rem;
+  background: #fdd;
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+
+/* Focus Areas */
+.focus-areas5566 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.focus-area-label5566 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  
+}
+
+.checkbox5566 {
+  accent-color: #4a90e2;
+}
+
+/* Investment Stages */
+.investment-stages5566 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.investment-stage-label5566 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  
+}
+
+.radio5566 {
+  accent-color: blue;
+}
+
+
+
+/* Confirmation Section */
+.confirm-button5566 {
+  background-color: #4a90e2;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.confirm-button5566:hover {
+  background-color: #357ab8;
+}
+
+/* Navigation Buttons */
+.navigation-buttons5566 {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.navigation-button5566 {
+  background-color: #4a90e2;
+  color: #fff;
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.3s;
+}
+
+.navigation-button5566:disabled {
+  background-color: #c4d4e1;
+  cursor: not-allowed;
+}
+
+.navigation-button5566:hover:enabled {
+  background-color: #357ab8;
+}
+
+/* Dashboard Button */
+.dashboard-button5566 {
+  background-color: #5cb85c;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.3s;
+}
+
+.dashboard-button5566:hover {
+  background-color: #4cae4c;
+}
+
+
+
+
+.focus-areas5566, .investment-stages5566 {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two equal-width columns */
+  gap: 8px; /* Space between items */
+}
+
+.focus-area-label5566, .investment-stage-label5566 {
+  display: flex;
+  align-items: center; /* Center checkbox/radio with label */
+}
+
+.checkbox5566, .radio5566 {
+  margin-right: 8px; /* Space between checkbox/radio and label text */
+}
+
+
+
+.heading-label {
+  display: block;
+  margin-top: 20px;  /* Space above each heading label */
+  margin-bottom: 10px;  /* Space below each heading label */
+  font-size: 1.1em; /* Optional: increase font size slightly */
+}
+
+.confirmation-table {
+  width: 100%;
+  border-collapse: collapse; /* Merge borders for a clean look */
+  margin-top: 20px; /* Optional: space above the table */
+  margin-left: 0; /* Remove any automatic centering */
+}
+
+.confirmation-table th,
+.confirmation-table td {
+  padding: 12px 20px;
+  border: 1px solid #ddd; /* Light border for each cell */
+  text-align: left; /* Align text to the left in each cell */
+}
+
+.confirmation-table th {
+  background-color: #f4f4f4; /* Light grey background for header cells */
+  font-weight: bold;
+}
+
+.confirmation-table td {
+  background-color: #fff; /* White background for data cells */
+}
+
+.confirm-button5566 {
+  margin-top: 20px; /* Optional: space below the table */
+  padding: 10px 20px;
+  background-color: #4a90e2; /* Green button background */
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.confirm-button5566:hover {
+  background-color: #357ab8; /* Darker green on hover */
+}
+
+
+
+

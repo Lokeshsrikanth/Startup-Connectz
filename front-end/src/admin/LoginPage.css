@@ -1,0 +1,180 @@
+
+ 
+ .login-container {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+  background-color: #ececec;
+}
+
+.left-panel,
+.right-panel {
+  width: 50%;
+  padding: 40px;
+}
+
+.left-panel h2 {
+  color: #e94e1b;
+}
+
+.left-panel p {
+  margin: 20px 0;
+}
+
+.connect-logo {
+  text-align: center;
+  margin: 20px auto;
+}
+
+.connect-logo img {
+  border-radius: 5px;
+  width: 200px;
+  max-width: 100%;
+}
+
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.right-panel h1 {
+  font-size: 1.8em;
+  margin-bottom: 20px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.form-group {
+  display: flex; 
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  width: 150px; 
+  font-size: 1em;
+  text-align: right; 
+  margin-right: 10px; 
+  padding-top: 35px;
+}
+
+.form-group input {
+  flex: 1; 
+  height: 40px; 
+  padding: 10px;
+  border: 1px solid #e4e3e3;
+  border-radius: 4px;
+  
+}
+
+
+@media screen and (max-width: 768px) {
+  .form-group {
+    flex-direction: column; 
+    align-items: flex-start; 
+  }
+
+  .form-group label {
+    width: 100%; 
+    text-align: left; 
+    margin-right: 0;
+    margin-bottom: 5px; 
+  }
+
+  .form-group input {
+    width: 100%; 
+  }
+}
+
+
+.forgot-password {
+  margin-top: 10px;
+  color: #e94e1b;
+  text-decoration: none;
+  font-size: 0.9em;
+}
+
+.login-button {
+  background-color: #e94e1b;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1em;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.register-section {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.register-section a {
+  color: #e94e1b;
+  text-decoration: none;
+}
+
+.social-login {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.social-login a img {
+  width: 30px;
+  margin: 0 10px;
+}
+
+
+@media screen and (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .left-panel,
+  .right-panel {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .left-panel {
+    text-align: center;
+  }
+
+  .right-panel {
+    margin-top: 20px;
+  }
+
+  .connect-logo img {
+    width: 150px;
+    mix-blend-mode: multiply; /* Blends the image with the parent background */
+    background-color: white; /* Optional: Set parent background to blend */
+  }
+  
+  .right-panel h1 {
+    font-size: 1.5em;
+  }
+
+  .form-group input {
+    width: 120%;
+  border: 2px solid;
+  border-color: grey;
+  }
+
+  .login-button {
+    width:85%;
+  }
+
+  .social-login a img {
+    width: 30px;
+  }
+}
+

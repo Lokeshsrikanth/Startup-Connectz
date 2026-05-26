@@ -1,0 +1,127 @@
+/* Faq.css */
+
+/* Container for the entire FAQ section */
+.faq-container {
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Background container for the FAQ section */
+.faq-background-container {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+/* Header styles */
+.faq-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.faq-header h1 {
+  font-size: 2rem;  /* Reduced font size */
+  color: #ffffff;
+  text-align: center;
+  font-weight: bold;
+}
+
+.faq-header p {
+  font-size: 1rem;  /* Reduced font size */
+  color: #d0d5db;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* List of FAQs */
+.faq-list {
+  margin-top: 20px;
+}
+
+.faq-item {
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #f1f1f1;
+  transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+  background-color: #e8e8e8;
+}
+
+/* FAQ question styles */
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  padding: 10px;
+  font-size: 1rem;  /* Reduced font size */
+  font-weight: bold;
+  color: #333;
+}
+
+.faq-question h2 {
+  margin: 0;
+}
+
+.icon {
+  font-size: 1.3rem;  /* Reduced font size */
+  color: #007bff;
+}
+
+/* Answer section styles */
+.faq-answer {
+  margin-top: 10px;
+  padding-left: 20px;
+  font-size: 0.95rem;  /* Reduced font size */
+  color: #555;
+}
+
+.faq-answer p {
+  margin: 0;
+}
+
+/* Footer styles */
+.faq-footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.85rem;  /* Reduced font size */
+  color: #777;
+}
+
+/* Make the FAQ mobile responsive */
+@media (max-width: 768px) {
+  .faq-container {
+    padding: 20px;
+  }
+
+  .faq-header h1 {
+    font-size: 1.6rem;  /* Reduced font size */
+  }
+
+  .faq-header p {
+    font-size: 0.95rem;  /* Reduced font size */
+  }
+
+  .faq-question h2 {
+    font-size: 0.95rem;  /* Reduced font size */
+  }
+
+  .icon {
+    font-size: 1.2rem;  /* Reduced font size */
+  }
+
+  .faq-answer p {
+    font-size: 0.85rem;  /* Reduced font size */
+  }
+
+  .faq-footer {
+    font-size: 0.75rem;  /* Reduced font size */
+  }
+}
